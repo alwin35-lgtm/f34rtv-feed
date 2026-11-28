@@ -454,8 +454,8 @@
         "lastResult": "loss",
         "lastResultAt": 1795786015000
       },
-      "callCity": "Las Vegas",
-      "callAt": 1795885238000,
+      "callCity": "San Diego",
+      "callAt": 1795885250000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1795885227000,
@@ -464,13 +464,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795885238000,
+      "lastPostAt": 1795885250000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 28,
+      "callsToday": 29,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -485,7 +485,7 @@
         8,
         8,
         2,
-        3,
+        4,
         0,
         0,
         0,
@@ -781,7 +781,7 @@
       },
       {
         "name": "San Diego",
-        "call": "75\u00b0 or below",
+        "call": "71\u00b0 to 72\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 31.8,
-    "postedToday": 28,
+    "postedToday": 29,
     "cityResults": [
       {
         "city": "Los Angeles",
