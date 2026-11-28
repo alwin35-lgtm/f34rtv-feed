@@ -454,23 +454,23 @@
         "lastResult": "loss",
         "lastResultAt": 1795786015000
       },
-      "callCity": "Seattle",
-      "callAt": 1795885226000,
+      "callCity": "Las Vegas",
+      "callAt": 1795885238000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1795885227000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795885226000,
+      "lastPostAt": 1795885238000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 27,
+      "callsToday": 28,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -485,7 +485,7 @@
         8,
         8,
         2,
-        2,
+        3,
         0,
         0,
         0,
@@ -751,7 +751,7 @@
       },
       {
         "name": "Las Vegas",
-        "call": "69\u00b0 to 70\u00b0",
+        "call": "66\u00b0 to 67\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 31.8,
-    "postedToday": 27,
+    "postedToday": 28,
     "cityResults": [
       {
         "city": "Los Angeles",
