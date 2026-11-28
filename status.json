@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T20:15:40.940720Z",
-  "generatedAtMs": 1795896940940,
+  "generatedAt": "2026-11-28T20:15:41.022893Z",
+  "generatedAtMs": 1795896941022,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -100,8 +100,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-28T20:15:40.940720Z",
-      "lastActiveMs": 1795896940940,
+      "lastActive": "2026-11-28T20:15:41.022893Z",
+      "lastActiveMs": 1795896941022,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -169,8 +169,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-28T20:15:40.940720Z",
-      "lastActiveMs": 1795896940940,
+      "lastActive": "2026-11-28T20:15:41.022893Z",
+      "lastActiveMs": 1795896941022,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -238,8 +238,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-28T20:15:40.940720Z",
-      "lastActiveMs": 1795896940940,
+      "lastActive": "2026-11-28T20:15:41.022893Z",
+      "lastActiveMs": 1795896941022,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -257,7 +257,7 @@
         "count": 62,
         "rate": 30.1
       },
-      "accuracy20": 75.0,
+      "accuracy20": 80.0,
       "callsToday": 81,
       "missed24h": 0,
       "eventsByHour": [
@@ -290,7 +290,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795896600657,
+      "heartbeatAt": 1795896940955,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -307,8 +307,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-28T20:15:40.940720Z",
-      "lastActiveMs": 1795896940940,
+      "lastActive": "2026-11-28T20:15:41.022893Z",
+      "lastActiveMs": 1795896941022,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -376,8 +376,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-28T20:15:40.940720Z",
-      "lastActiveMs": 1795896940940,
+      "lastActive": "2026-11-28T20:15:41.022893Z",
+      "lastActiveMs": 1795896941022,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -440,8 +440,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-28T20:15:40.940720Z",
-      "lastActiveMs": 1795896940940,
+      "lastActive": "2026-11-28T20:15:41.022893Z",
+      "lastActiveMs": 1795896941022,
       "events24h": 29,
       "runLive": true,
       "callingNow": false,
@@ -1086,9 +1086,9 @@
         "bestNightDay": "2026-11-27"
       },
       "SOL 15 Min": {
-        "current": 7,
+        "current": 8,
         "kind": "win",
-        "bestWins": 49,
+        "bestWins": 50,
         "bestDay": "2026-11-28",
         "bestNightWins": 19,
         "bestNightDay": "2026-11-27"
