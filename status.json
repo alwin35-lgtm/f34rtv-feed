@@ -454,23 +454,23 @@
         "lastResult": "loss",
         "lastResultAt": 1795786015000
       },
-      "callCity": "Dallas",
-      "callAt": 1795878042000,
+      "callCity": "Austin",
+      "callAt": 1795878032000,
       "lastError": null,
-      "lastErrorAt": null,
+      "lastErrorAt": 0,
       "heartbeatAt": 1795878034000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795878042000,
+      "lastPostAt": 1795878032000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 19,
+      "callsToday": 18,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -483,7 +483,7 @@
         1,
         0,
         8,
-        4,
+        3,
         0,
         0,
         0,
@@ -715,7 +715,7 @@
       },
       {
         "name": "Dallas",
-        "call": "63\u00b0 to 64\u00b0",
+        "call": "70\u00b0 to 71\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 31.8,
-    "postedToday": 19,
+    "postedToday": 18,
     "cityResults": [
       {
         "city": "Los Angeles",
