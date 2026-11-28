@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T15:00:40.573693Z",
-  "generatedAtMs": 1795878040573,
+  "generatedAt": "2026-11-28T15:00:41.478705Z",
+  "generatedAtMs": 1795878041478,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -100,8 +100,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-28T15:00:40.573693Z",
-      "lastActiveMs": 1795878040573,
+      "lastActive": "2026-11-28T15:00:41.478705Z",
+      "lastActiveMs": 1795878041478,
       "events24h": 87,
       "runLive": true,
       "callingNow": false,
@@ -169,8 +169,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-28T15:00:40.573693Z",
-      "lastActiveMs": 1795878040573,
+      "lastActive": "2026-11-28T15:00:41.478705Z",
+      "lastActiveMs": 1795878041478,
       "events24h": 87,
       "runLive": true,
       "callingNow": false,
@@ -178,10 +178,10 @@
       "lastSender": "appu",
       "kind": "desk",
       "score": {
-        "wins": 184,
+        "wins": 185,
         "losses": 50,
         "lastResult": "win",
-        "lastResultAt": 1795877141765
+        "lastResultAt": 1795878041386
       },
       "lastPostAt": 1795877701974,
       "noTrade": {
@@ -221,7 +221,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795877701987,
+      "heartbeatAt": 1795878041415,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -238,8 +238,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-28T15:00:40.573693Z",
-      "lastActiveMs": 1795878040573,
+      "lastActive": "2026-11-28T15:00:41.478705Z",
+      "lastActiveMs": 1795878041478,
       "events24h": 87,
       "runLive": true,
       "callingNow": false,
@@ -307,8 +307,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-28T15:00:40.573693Z",
-      "lastActiveMs": 1795878040573,
+      "lastActive": "2026-11-28T15:00:41.478705Z",
+      "lastActiveMs": 1795878041478,
       "events24h": 87,
       "runLive": true,
       "callingNow": false,
@@ -376,8 +376,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-28T15:00:40.573693Z",
-      "lastActiveMs": 1795878040573,
+      "lastActive": "2026-11-28T15:00:41.478705Z",
+      "lastActiveMs": 1795878041478,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -440,8 +440,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-28T15:00:40.573693Z",
-      "lastActiveMs": 1795878040573,
+      "lastActive": "2026-11-28T15:00:41.478705Z",
+      "lastActiveMs": 1795878041478,
       "events24h": 18,
       "runLive": true,
       "callingNow": true,
@@ -454,23 +454,23 @@
         "lastResult": "loss",
         "lastResultAt": 1795786015000
       },
-      "callCity": "Austin",
-      "callAt": 1795878032000,
+      "callCity": "Dallas",
+      "callAt": 1795878042000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1795878034000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795878032000,
+      "lastPostAt": 1795878042000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 18,
+      "callsToday": 19,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -483,7 +483,7 @@
         1,
         0,
         8,
-        3,
+        4,
         0,
         0,
         0,
@@ -501,6 +501,13 @@
     }
   ],
   "ticker": [
+    {
+      "name": "ETH 15 Min",
+      "cluster": "Ethereum",
+      "sender": "system",
+      "at": 1795878041386,
+      "label": "Result settled"
+    },
     {
       "name": "SOL 15 Min",
       "cluster": "Solana",
@@ -549,13 +556,6 @@
       "sender": "bot",
       "at": 1795877701047,
       "label": "Call posted"
-    },
-    {
-      "name": "ETH 15 Min",
-      "cluster": "Ethereum",
-      "sender": "system",
-      "at": 1795877141765,
-      "label": "Result settled"
     },
     {
       "name": "BTC 15 Min",
@@ -715,7 +715,7 @@
       },
       {
         "name": "Dallas",
-        "call": "70\u00b0 to 71\u00b0",
+        "call": "63\u00b0 to 64\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 31.8,
-    "postedToday": 18,
+    "postedToday": 19,
     "cityResults": [
       {
         "city": "Los Angeles",
@@ -1078,7 +1078,7 @@
         "bestNightDay": "2026-11-27"
       },
       "ETH 15 Min": {
-        "current": 2,
+        "current": 3,
         "kind": "win",
         "bestWins": 39,
         "bestDay": "2026-11-27",
