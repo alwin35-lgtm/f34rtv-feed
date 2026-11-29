@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T20:45:42.578650Z",
-  "generatedAtMs": 1795985142578,
+  "generatedAt": "2026-11-29T20:45:50.124874Z",
+  "generatedAtMs": 1795985150124,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T20:45:42.578650Z",
-      "lastActiveMs": 1795985142578,
+      "lastActive": "2026-11-29T20:45:50.124874Z",
+      "lastActiveMs": 1795985150124,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -122,10 +122,10 @@
       "lastSender": "appu",
       "kind": "desk",
       "score": {
-        "wins": 276,
+        "wins": 277,
         "losses": 78,
         "lastResult": "win",
-        "lastResultAt": 1795984243357
+        "lastResultAt": 1795985149979
       },
       "lastPostAt": 1795984800639,
       "noTrade": {
@@ -165,7 +165,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795984800655,
+      "heartbeatAt": 1795985150031,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T20:45:42.578650Z",
-      "lastActiveMs": 1795985142578,
+      "lastActive": "2026-11-29T20:45:50.124874Z",
+      "lastActiveMs": 1795985150124,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T20:45:42.578650Z",
-      "lastActiveMs": 1795985142578,
+      "lastActive": "2026-11-29T20:45:50.124874Z",
+      "lastActiveMs": 1795985150124,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T20:45:42.578650Z",
-      "lastActiveMs": 1795985142578,
+      "lastActive": "2026-11-29T20:45:50.124874Z",
+      "lastActiveMs": 1795985150124,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-29T20:45:42.578650Z",
-      "lastActiveMs": 1795985142578,
+      "lastActive": "2026-11-29T20:45:50.124874Z",
+      "lastActiveMs": 1795985150124,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-29T20:45:42.578650Z",
-      "lastActiveMs": 1795985142578,
+      "lastActive": "2026-11-29T20:45:50.124874Z",
+      "lastActiveMs": 1795985150124,
       "events24h": 30,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-29T20:45:42.578650Z",
-      "lastActiveMs": 1795985142578,
+      "lastActive": "2026-11-29T20:45:50.124874Z",
+      "lastActiveMs": 1795985150124,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -560,7 +560,7 @@
             "call": "DOWN",
             "confidence": "68%",
             "price": "74\u00a2",
-            "result": "pending"
+            "result": "right"
           },
           {
             "coin": "ETH",
@@ -628,6 +628,13 @@
   ],
   "ticker": [
     {
+      "name": "BTC 15 Min",
+      "cluster": "Bitcoin",
+      "sender": "system",
+      "at": 1795985149979,
+      "label": "Result settled"
+    },
+    {
       "name": "SOL 15 Min",
       "cluster": "Solana",
       "sender": "system",
@@ -675,13 +682,6 @@
       "sender": "bot",
       "at": 1795984800639,
       "label": "Call posted"
-    },
-    {
-      "name": "BTC 15 Min",
-      "cluster": "Bitcoin",
-      "sender": "system",
-      "at": 1795984243357,
-      "label": "Result settled"
     },
     {
       "name": "BTC 15 Min",
@@ -1213,7 +1213,7 @@
     ],
     "streaks": {
       "BTC 15 Min": {
-        "current": 9,
+        "current": 10,
         "kind": "win",
         "bestWins": 77,
         "bestDay": "2026-11-28",
