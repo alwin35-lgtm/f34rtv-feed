@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T13:15:24.673578Z",
-  "generatedAtMs": 1795958124673,
+  "generatedAt": "2026-11-29T13:15:25.092325Z",
+  "generatedAtMs": 1795958125092,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -100,8 +100,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T13:15:24.673578Z",
-      "lastActiveMs": 1795958124673,
+      "lastActive": "2026-11-29T13:15:25.092325Z",
+      "lastActiveMs": 1795958125092,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -169,8 +169,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T13:15:24.673578Z",
-      "lastActiveMs": 1795958124673,
+      "lastActive": "2026-11-29T13:15:25.092325Z",
+      "lastActiveMs": 1795958125092,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -238,8 +238,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T13:15:24.673578Z",
-      "lastActiveMs": 1795958124673,
+      "lastActive": "2026-11-29T13:15:25.092325Z",
+      "lastActiveMs": 1795958125092,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -307,8 +307,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T13:15:24.673578Z",
-      "lastActiveMs": 1795958124673,
+      "lastActive": "2026-11-29T13:15:25.092325Z",
+      "lastActiveMs": 1795958125092,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -316,10 +316,10 @@
       "lastSender": "xrp",
       "kind": "desk",
       "score": {
-        "wins": 249,
+        "wins": 250,
         "losses": 73,
-        "lastResult": "loss",
-        "lastResultAt": 1795957232891
+        "lastResult": "win",
+        "lastResultAt": 1795958124991
       },
       "lastPostAt": 1795957801117,
       "noTrade": {
@@ -359,7 +359,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795957801133,
+      "heartbeatAt": 1795958125017,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -376,8 +376,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-29T13:15:24.673578Z",
-      "lastActiveMs": 1795958124673,
+      "lastActive": "2026-11-29T13:15:25.092325Z",
+      "lastActiveMs": 1795958125092,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -440,8 +440,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-29T13:15:24.673578Z",
-      "lastActiveMs": 1795958124673,
+      "lastActive": "2026-11-29T13:15:25.092325Z",
+      "lastActiveMs": 1795958125092,
       "events24h": 7,
       "runLive": true,
       "callingNow": false,
@@ -502,6 +502,13 @@
   ],
   "ticker": [
     {
+      "name": "XRP 15 Min",
+      "cluster": "XRP",
+      "sender": "system",
+      "at": 1795958124991,
+      "label": "Result settled"
+    },
+    {
       "name": "SOL 15 Min",
       "cluster": "Solana",
       "sender": "system",
@@ -535,13 +542,6 @@
       "sender": "bot",
       "at": 1795957801029,
       "label": "Call posted"
-    },
-    {
-      "name": "XRP 15 Min",
-      "cluster": "XRP",
-      "sender": "system",
-      "at": 1795957232891,
-      "label": "Result settled"
     },
     {
       "name": "BTC 15 Min",
@@ -1113,7 +1113,7 @@
       },
       "XRP 15 Min": {
         "current": 1,
-        "kind": "loss",
+        "kind": "win",
         "bestWins": 67,
         "bestDay": "2026-11-28",
         "bestNightWins": 20,
