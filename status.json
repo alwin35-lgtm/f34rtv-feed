@@ -454,23 +454,23 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "Miami",
-      "callAt": 1795960839000,
+      "callCity": "Philadelphia",
+      "callAt": 1795960849000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1795960841000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795960839000,
+      "lastPostAt": 1795960849000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 10,
+      "callsToday": 11,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -482,7 +482,7 @@
         0,
         1,
         0,
-        3,
+        4,
         0,
         0,
         0,
@@ -727,9 +727,9 @@
       },
       {
         "name": "Philadelphia",
-        "call": "52\u00b0 to 53\u00b0",
-        "resolved": true,
-        "correct": true
+        "call": "62\u00b0 to 63\u00b0",
+        "resolved": false,
+        "correct": null
       },
       {
         "name": "Boston",
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 36.4,
-    "postedToday": 10,
+    "postedToday": 11,
     "cityResults": [
       {
         "city": "Trenton",
