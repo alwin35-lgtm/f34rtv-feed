@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T11:55:16.319730Z",
-  "generatedAtMs": 1795953316319,
+  "generatedAt": "2026-11-29T11:59:16.308457Z",
+  "generatedAtMs": 1795953556308,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -100,8 +100,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T11:55:16.319730Z",
-      "lastActiveMs": 1795953316319,
+      "lastActive": "2026-11-29T11:59:16.308457Z",
+      "lastActiveMs": 1795953556308,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -169,8 +169,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T11:55:16.319730Z",
-      "lastActiveMs": 1795953316319,
+      "lastActive": "2026-11-29T11:59:16.308457Z",
+      "lastActiveMs": 1795953556308,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -238,8 +238,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T11:55:16.319730Z",
-      "lastActiveMs": 1795953316319,
+      "lastActive": "2026-11-29T11:59:16.308457Z",
+      "lastActiveMs": 1795953556308,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -307,8 +307,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T11:55:16.319730Z",
-      "lastActiveMs": 1795953316319,
+      "lastActive": "2026-11-29T11:59:16.308457Z",
+      "lastActiveMs": 1795953556308,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -376,8 +376,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-29T11:55:16.319730Z",
-      "lastActiveMs": 1795953316319,
+      "lastActive": "2026-11-29T11:59:16.308457Z",
+      "lastActiveMs": 1795953556308,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -440,11 +440,11 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-29T11:55:16.319730Z",
-      "lastActiveMs": 1795953316319,
+      "lastActive": "2026-11-29T11:59:16.308457Z",
+      "lastActiveMs": 1795953556308,
       "events24h": 6,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -454,23 +454,23 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "London",
-      "callAt": 1795942808000,
+      "callCity": "Buenos Aires",
+      "callAt": 1795953609000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1795950611000,
       "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795942808000,
+      "lastPostAt": 1795953609000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 6,
+      "callsToday": 7,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -480,7 +480,7 @@
         1,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -679,7 +679,7 @@
       },
       {
         "name": "Buenos Aires",
-        "call": "35\u00b0C",
+        "call": "36\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 36.4,
-    "postedToday": 6,
+    "postedToday": 7,
     "cityResults": [
       {
         "city": "Trenton",
