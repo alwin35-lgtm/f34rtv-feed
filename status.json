@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T14:00:25.974798Z",
-  "generatedAtMs": 1795960825974,
+  "generatedAt": "2026-11-29T14:00:25.640798Z",
+  "generatedAtMs": 1795960825640,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -100,8 +100,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T14:00:25.974798Z",
-      "lastActiveMs": 1795960825974,
+      "lastActive": "2026-11-29T14:00:25.640798Z",
+      "lastActiveMs": 1795960825640,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -169,8 +169,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T14:00:25.974798Z",
-      "lastActiveMs": 1795960825974,
+      "lastActive": "2026-11-29T14:00:25.640798Z",
+      "lastActiveMs": 1795960825640,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -238,8 +238,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T14:00:25.974798Z",
-      "lastActiveMs": 1795960825974,
+      "lastActive": "2026-11-29T14:00:25.640798Z",
+      "lastActiveMs": 1795960825640,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -247,10 +247,10 @@
       "lastSender": "sol",
       "kind": "desk",
       "score": {
-        "wins": 252,
+        "wins": 251,
         "losses": 73,
         "lastResult": "win",
-        "lastResultAt": 1795960825867
+        "lastResultAt": 1795959940836
       },
       "lastPostAt": 1795960502414,
       "noTrade": {
@@ -290,7 +290,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795960825895,
+      "heartbeatAt": 1795960502430,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -307,8 +307,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T14:00:25.974798Z",
-      "lastActiveMs": 1795960825974,
+      "lastActive": "2026-11-29T14:00:25.640798Z",
+      "lastActiveMs": 1795960825640,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -376,8 +376,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-29T14:00:25.974798Z",
-      "lastActiveMs": 1795960825974,
+      "lastActive": "2026-11-29T14:00:25.640798Z",
+      "lastActiveMs": 1795960825640,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -440,8 +440,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-29T14:00:25.974798Z",
-      "lastActiveMs": 1795960825974,
+      "lastActive": "2026-11-29T14:00:25.640798Z",
+      "lastActiveMs": 1795960825640,
       "events24h": 8,
       "runLive": true,
       "callingNow": true,
@@ -454,23 +454,23 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "Toronto",
-      "callAt": 1795960828000,
+      "callCity": "Atlanta",
+      "callAt": 1795960817000,
       "lastError": null,
-      "lastErrorAt": null,
+      "lastErrorAt": 0,
       "heartbeatAt": 1795960820000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795960828000,
+      "lastPostAt": 1795960817000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 9,
+      "callsToday": 8,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -482,7 +482,7 @@
         0,
         1,
         0,
-        2,
+        1,
         0,
         0,
         0,
@@ -501,13 +501,6 @@
     }
   ],
   "ticker": [
-    {
-      "name": "SOL 15 Min",
-      "cluster": "Solana",
-      "sender": "system",
-      "at": 1795960825867,
-      "label": "Result settled"
-    },
     {
       "name": "XRP 15 Min",
       "cluster": "XRP",
@@ -555,6 +548,13 @@
       "cluster": "Ethereum",
       "sender": "system",
       "at": 1795959940978,
+      "label": "Result settled"
+    },
+    {
+      "name": "SOL 15 Min",
+      "cluster": "Solana",
+      "sender": "system",
+      "at": 1795959940836,
       "label": "Result settled"
     },
     {
@@ -667,7 +667,7 @@
       },
       {
         "name": "Toronto",
-        "call": "7\u00b0C",
+        "call": "9\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 36.4,
-    "postedToday": 9,
+    "postedToday": 8,
     "cityResults": [
       {
         "city": "Trenton",
@@ -1104,7 +1104,7 @@
         "bestNightDay": "2026-11-28"
       },
       "SOL 15 Min": {
-        "current": 4,
+        "current": 3,
         "kind": "win",
         "bestWins": 75,
         "bestDay": "2026-11-28",
