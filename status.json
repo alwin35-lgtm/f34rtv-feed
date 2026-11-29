@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T20:10:16.309473Z",
-  "generatedAtMs": 1795983016309,
+  "generatedAt": "2026-11-29T20:13:16.326948Z",
+  "generatedAtMs": 1795983196326,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T20:10:16.309473Z",
-      "lastActiveMs": 1795983016309,
+      "lastActive": "2026-11-29T20:13:16.326948Z",
+      "lastActiveMs": 1795983196326,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T20:10:16.309473Z",
-      "lastActiveMs": 1795983016309,
+      "lastActive": "2026-11-29T20:13:16.326948Z",
+      "lastActiveMs": 1795983196326,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T20:10:16.309473Z",
-      "lastActiveMs": 1795983016309,
+      "lastActive": "2026-11-29T20:13:16.326948Z",
+      "lastActiveMs": 1795983196326,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T20:10:16.309473Z",
-      "lastActiveMs": 1795983016309,
+      "lastActive": "2026-11-29T20:13:16.326948Z",
+      "lastActiveMs": 1795983196326,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-29T20:10:16.309473Z",
-      "lastActiveMs": 1795983016309,
+      "lastActive": "2026-11-29T20:13:16.326948Z",
+      "lastActiveMs": 1795983196326,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-29T20:10:16.309473Z",
-      "lastActiveMs": 1795983016309,
+      "lastActive": "2026-11-29T20:13:16.326948Z",
+      "lastActiveMs": 1795983196326,
       "events24h": 30,
       "runLive": true,
       "callingNow": false,
@@ -524,16 +524,16 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-29T20:10:16.309473Z",
-      "lastActiveMs": 1795983016309,
+      "lastActive": "2026-11-29T20:13:16.326948Z",
+      "lastActiveMs": 1795983196326,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Orders locked \u00b7 Skipped this window",
       "lastSender": "kalshi",
       "kind": "desk",
-      "lastPostAt": 1795982238680,
-      "heartbeatAt": 1795982238680,
+      "lastPostAt": 1795983149377,
+      "heartbeatAt": 1795983149377,
       "heartbeatState": "running",
       "stale": false,
       "alert": null,
@@ -552,7 +552,7 @@
         "maxOrdersPerDay": 1,
         "sizeUpAt": 20,
         "sizeDownBelow": 19,
-        "lastScan": "STOP file present - no orders placed | size $1 at $9.80 | BTC: skip - price 80c above 65c | ETH: skip - confidence 79 below 80 | SOL: skip - confidence 79 below 80 | XRP: skip - price 94c above 65c",
+        "lastScan": "STOP file present - no orders placed | size $1 at $9.80 | BTC: skip - confidence 58 below 80 | ETH: skip - confidence 75 below 80 | SOL: skip - confidence 73 below 80 | XRP: skip - confidence 64 below 80",
         "window": [
           {
             "coin": "BTC",
@@ -693,7 +693,7 @@
   "stats": {
     "botCount": 7,
     "working": 7,
-    "active10m": 5,
+    "active10m": 6,
     "active24h": 6,
     "events24h": 414
   },
