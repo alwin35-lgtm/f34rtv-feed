@@ -444,7 +444,7 @@
       "lastActiveMs": 1795960816313,
       "events24h": 7,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -454,23 +454,23 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "Buenos Aires",
-      "callAt": 1795953609000,
+      "callCity": "Atlanta",
+      "callAt": 1795960817000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1795960805000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795953609000,
+      "lastPostAt": 1795960817000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 7,
+      "callsToday": 8,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -482,7 +482,7 @@
         0,
         1,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -661,7 +661,7 @@
       },
       {
         "name": "Atlanta",
-        "call": "62-63\u00b0F",
+        "call": "56-57\u00b0F",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 36.4,
-    "postedToday": 7,
+    "postedToday": 8,
     "cityResults": [
       {
         "city": "Trenton",
