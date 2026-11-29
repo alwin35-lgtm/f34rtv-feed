@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T23:40:02.701595Z",
-  "generatedAtMs": 1795995602701,
+  "generatedAt": "2026-11-29T23:40:16.287483Z",
+  "generatedAtMs": 1795995616287,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T23:40:02.701595Z",
-      "lastActiveMs": 1795995602701,
+      "lastActive": "2026-11-29T23:40:16.287483Z",
+      "lastActiveMs": 1795995616287,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T23:40:02.701595Z",
-      "lastActiveMs": 1795995602701,
+      "lastActive": "2026-11-29T23:40:16.287483Z",
+      "lastActiveMs": 1795995616287,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T23:40:02.701595Z",
-      "lastActiveMs": 1795995602701,
+      "lastActive": "2026-11-29T23:40:16.287483Z",
+      "lastActiveMs": 1795995616287,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,9 +320,9 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T23:40:02.701595Z",
-      "lastActiveMs": 1795995602701,
-      "events24h": 97,
+      "lastActive": "2026-11-29T23:40:16.287483Z",
+      "lastActiveMs": 1795995616287,
+      "events24h": 96,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -366,7 +366,7 @@
         4,
         4,
         4,
-        5
+        4
       ],
       "lastMessageUrl": "channel 1574801050634813560 / message 1575325262709657683",
       "alert": null,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-29T23:40:02.701595Z",
-      "lastActiveMs": 1795995602701,
+      "lastActive": "2026-11-29T23:40:16.287483Z",
+      "lastActiveMs": 1795995616287,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-29T23:40:02.701595Z",
-      "lastActiveMs": 1795995602701,
+      "lastActive": "2026-11-29T23:40:16.287483Z",
+      "lastActiveMs": 1795995616287,
       "events24h": 30,
       "runLive": true,
       "callingNow": false,
@@ -524,16 +524,16 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-29T23:40:02.701595Z",
-      "lastActiveMs": 1795995602701,
+      "lastActive": "2026-11-29T23:40:16.287483Z",
+      "lastActiveMs": 1795995616287,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Private desk",
       "lastSender": "kalshi",
       "kind": "desk",
-      "lastPostAt": 1795994825269,
-      "heartbeatAt": 1795994825269,
+      "lastPostAt": 1795995610944,
+      "heartbeatAt": 1795995610944,
       "heartbeatState": "running",
       "stale": false,
       "alert": null,
@@ -647,9 +647,9 @@
   "stats": {
     "botCount": 7,
     "working": 7,
-    "active10m": 5,
+    "active10m": 6,
     "active24h": 6,
-    "events24h": 415
+    "events24h": 414
   },
   "schema": 2,
   "weather": {
