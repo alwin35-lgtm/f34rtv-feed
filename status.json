@@ -454,29 +454,29 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "Munich",
-      "callAt": 1795939226000,
+      "callCity": "Warsaw",
+      "callAt": 1795939266000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1795939227000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795939226000,
+      "lastPostAt": 1795939266000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 2,
+      "callsToday": 4,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
-        2,
+        4,
         0,
         0,
         0,
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 37.5,
-    "postedToday": 2,
+    "postedToday": 4,
     "cityResults": [
       {
         "city": "Trenton",
