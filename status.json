@@ -454,23 +454,23 @@
         "lastResult": "loss",
         "lastResultAt": 1795786015000
       },
-      "callCity": "Seoul",
-      "callAt": 1795910410000,
+      "callCity": "Tokyo",
+      "callAt": 1795910420000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1795910412000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795910410000,
+      "lastPostAt": 1795910420000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 30,
+      "callsToday": 31,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -492,7 +492,7 @@
         0,
         0,
         0,
-        1,
+        2,
         0,
         0,
         0,
@@ -589,7 +589,7 @@
       },
       {
         "name": "Tokyo",
-        "call": "14\u00b0C",
+        "call": "15\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 31.8,
-    "postedToday": 30,
+    "postedToday": 31,
     "cityResults": [
       {
         "city": "Los Angeles",
