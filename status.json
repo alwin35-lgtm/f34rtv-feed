@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T23:00:37.040388Z",
-  "generatedAtMs": 1795993237040,
+  "generatedAt": "2026-11-29T23:00:41.113002Z",
+  "generatedAtMs": 1795993241113,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T23:00:37.040388Z",
-      "lastActiveMs": 1795993237040,
+      "lastActive": "2026-11-29T23:00:41.113002Z",
+      "lastActiveMs": 1795993241113,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T23:00:37.040388Z",
-      "lastActiveMs": 1795993237040,
+      "lastActive": "2026-11-29T23:00:41.113002Z",
+      "lastActiveMs": 1795993241113,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -192,16 +192,16 @@
       "kind": "desk",
       "score": {
         "wins": 290,
-        "losses": 72,
-        "lastResult": "win",
-        "lastResultAt": 1795992342099
+        "losses": 73,
+        "lastResult": "loss",
+        "lastResultAt": 1795993241016
       },
       "lastPostAt": 1795992900402,
       "noTrade": {
         "count": 71,
         "rate": 22.8
       },
-      "accuracy20": 90.0,
+      "accuracy20": 85.0,
       "callsToday": 92,
       "missed24h": 0,
       "eventsByHour": [
@@ -234,7 +234,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795992900414,
+      "heartbeatAt": 1795993241046,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T23:00:37.040388Z",
-      "lastActiveMs": 1795993237040,
+      "lastActive": "2026-11-29T23:00:41.113002Z",
+      "lastActiveMs": 1795993241113,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T23:00:37.040388Z",
-      "lastActiveMs": 1795993237040,
+      "lastActive": "2026-11-29T23:00:41.113002Z",
+      "lastActiveMs": 1795993241113,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-29T23:00:37.040388Z",
-      "lastActiveMs": 1795993237040,
+      "lastActive": "2026-11-29T23:00:41.113002Z",
+      "lastActiveMs": 1795993241113,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-29T23:00:37.040388Z",
-      "lastActiveMs": 1795993237040,
+      "lastActive": "2026-11-29T23:00:41.113002Z",
+      "lastActiveMs": 1795993241113,
       "events24h": 30,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-29T23:00:37.040388Z",
-      "lastActiveMs": 1795993237040,
+      "lastActive": "2026-11-29T23:00:41.113002Z",
+      "lastActiveMs": 1795993241113,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -567,7 +567,7 @@
             "call": "DOWN",
             "confidence": "58%",
             "price": "60\u00a2",
-            "result": "pending"
+            "result": "wrong"
           },
           {
             "coin": "SOL",
@@ -628,6 +628,13 @@
   ],
   "ticker": [
     {
+      "name": "ETH 15 Min",
+      "cluster": "Ethereum",
+      "sender": "system",
+      "at": 1795993241016,
+      "label": "Result settled"
+    },
+    {
       "name": "BTC 15 Min",
       "cluster": "Bitcoin",
       "sender": "system",
@@ -675,13 +682,6 @@
       "sender": "bot",
       "at": 1795992900368,
       "label": "Call posted"
-    },
-    {
-      "name": "ETH 15 Min",
-      "cluster": "Ethereum",
-      "sender": "system",
-      "at": 1795992342099,
-      "label": "Result settled"
     },
     {
       "name": "BTC 15 Min",
@@ -1221,8 +1221,8 @@
         "bestNightDay": "2026-11-28"
       },
       "ETH 15 Min": {
-        "current": 2,
-        "kind": "win",
+        "current": 1,
+        "kind": "loss",
         "bestWins": 81,
         "bestDay": "2026-11-28",
         "bestNightWins": 21,
