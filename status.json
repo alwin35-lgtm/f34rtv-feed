@@ -454,23 +454,23 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "Seattle",
-      "callAt": 1795971631000,
+      "callCity": "Las Vegas",
+      "callAt": 1795971641000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1795971632000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795971631000,
+      "lastPostAt": 1795971641000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 28,
+      "callsToday": 29,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -485,7 +485,7 @@
         9,
         8,
         2,
-        2,
+        3,
         0,
         0,
         0,
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 36.4,
-    "postedToday": 28,
+    "postedToday": 29,
     "cityResults": [
       {
         "city": "Trenton",
