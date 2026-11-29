@@ -454,8 +454,8 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "Minneapolis",
-      "callAt": 1795964456000,
+      "callCity": "New Orleans",
+      "callAt": 1795964466000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1795964435000,
@@ -464,13 +464,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795964456000,
+      "lastPostAt": 1795964466000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 21,
+      "callsToday": 22,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -483,7 +483,7 @@
         1,
         0,
         9,
-        5,
+        6,
         0,
         0,
         0,
@@ -763,7 +763,7 @@
       },
       {
         "name": "New Orleans",
-        "call": "71\u00b0 to 72\u00b0",
+        "call": "57\u00b0 to 58\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 36.4,
-    "postedToday": 21,
+    "postedToday": 22,
     "cityResults": [
       {
         "city": "Trenton",
