@@ -454,8 +454,8 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "Las Vegas",
-      "callAt": 1795971641000,
+      "callCity": "San Diego",
+      "callAt": 1795971651000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1795971632000,
@@ -464,13 +464,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795971641000,
+      "lastPostAt": 1795971651000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 29,
+      "callsToday": 30,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -485,7 +485,7 @@
         9,
         8,
         2,
-        3,
+        4,
         0,
         0,
         0,
@@ -781,7 +781,7 @@
       },
       {
         "name": "San Diego",
-        "call": "71\u00b0 to 72\u00b0",
+        "call": "69\u00b0 or below",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 36.4,
-    "postedToday": 29,
+    "postedToday": 30,
     "cityResults": [
       {
         "city": "Trenton",
