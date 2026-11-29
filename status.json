@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T07:05:16.293113Z",
-  "generatedAtMs": 1795935916293,
+  "generatedAt": "2026-11-29T07:09:16.297086Z",
+  "generatedAtMs": 1795936156297,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -100,8 +100,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T07:05:16.293113Z",
-      "lastActiveMs": 1795935916293,
+      "lastActive": "2026-11-29T07:09:16.297086Z",
+      "lastActiveMs": 1795936156297,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -169,8 +169,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T07:05:16.293113Z",
-      "lastActiveMs": 1795935916293,
+      "lastActive": "2026-11-29T07:09:16.297086Z",
+      "lastActiveMs": 1795936156297,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -238,8 +238,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T07:05:16.293113Z",
-      "lastActiveMs": 1795935916293,
+      "lastActive": "2026-11-29T07:09:16.297086Z",
+      "lastActiveMs": 1795936156297,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -307,8 +307,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-29T07:05:16.293113Z",
-      "lastActiveMs": 1795935916293,
+      "lastActive": "2026-11-29T07:09:16.297086Z",
+      "lastActiveMs": 1795936156297,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -376,8 +376,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-29T07:05:16.293113Z",
-      "lastActiveMs": 1795935916293,
+      "lastActive": "2026-11-29T07:09:16.297086Z",
+      "lastActiveMs": 1795936156297,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -440,8 +440,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-29T07:05:16.293113Z",
-      "lastActiveMs": 1795935916293,
+      "lastActive": "2026-11-29T07:09:16.297086Z",
+      "lastActiveMs": 1795936156297,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -804,7 +804,7 @@
         "correct": null
       }
     ],
-    "accuracy": 34.2,
+    "accuracy": 37.5,
     "postedToday": 0,
     "cityResults": [
       {
@@ -833,6 +833,15 @@
         "actualUnit": "F",
         "actualF": 74.0,
         "correct": false
+      },
+      {
+        "city": "Phoenix",
+        "date": "2026-11-28",
+        "call": "75\u00b0 to 76\u00b0",
+        "actual": 75,
+        "actualUnit": "F",
+        "actualF": 75.0,
+        "correct": true
       },
       {
         "city": "Oklahoma City",
@@ -925,6 +934,15 @@
         "correct": false
       },
       {
+        "city": "Denver",
+        "date": "2026-11-28",
+        "call": "51\u00b0 or above",
+        "actual": 60,
+        "actualUnit": "F",
+        "actualF": 60.0,
+        "correct": true
+      },
+      {
         "city": "Austin",
         "date": "2026-11-28",
         "call": "73\u00b0 to 74\u00b0",
@@ -949,24 +967,6 @@
         "actual": 62,
         "actualUnit": "F",
         "actualF": 62.0,
-        "correct": false
-      },
-      {
-        "city": "Los Angeles",
-        "date": "2026-11-26",
-        "call": "80\u201381\u00b0F",
-        "actual": 80,
-        "actualUnit": "F",
-        "actualF": 80.0,
-        "correct": true
-      },
-      {
-        "city": "Buenos Aires",
-        "date": "2026-11-26",
-        "call": "78.8\u00b0F",
-        "actual": 27,
-        "actualUnit": "C",
-        "actualF": 80.6,
         "correct": false
       }
     ]
