@@ -454,23 +454,23 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "Chicago",
-      "callAt": 1795964412000,
+      "callCity": "Houston",
+      "callAt": 1795964422000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1795964414000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1795964412000,
+      "lastPostAt": 1795964422000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 17,
+      "callsToday": 18,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -483,7 +483,7 @@
         1,
         0,
         9,
-        1,
+        2,
         0,
         0,
         0,
@@ -709,7 +709,7 @@
       },
       {
         "name": "Houston",
-        "call": "69\u00b0 to 70\u00b0",
+        "call": "63\u00b0 to 64\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -805,7 +805,7 @@
       }
     ],
     "accuracy": 36.4,
-    "postedToday": 17,
+    "postedToday": 18,
     "cityResults": [
       {
         "city": "Trenton",
