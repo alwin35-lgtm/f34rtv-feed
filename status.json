@@ -895,9 +895,45 @@
         "correct": null
       }
     ],
-    "accuracy": 36.1,
+    "accuracy": 35.4,
     "postedToday": 5,
     "cityResults": [
+      {
+        "city": "San Diego",
+        "date": "2026-11-29",
+        "call": "71\u00b0 to 72\u00b0",
+        "actual": 72,
+        "actualUnit": "F",
+        "actualF": 72.0,
+        "correct": true
+      },
+      {
+        "city": "Las Vegas",
+        "date": "2026-11-29",
+        "call": "66\u00b0 to 67\u00b0",
+        "actual": 62,
+        "actualUnit": "F",
+        "actualF": 62.0,
+        "correct": false
+      },
+      {
+        "city": "Seattle",
+        "date": "2026-11-29",
+        "call": "47\u00b0 to 48\u00b0",
+        "actual": 49,
+        "actualUnit": "F",
+        "actualF": 49.0,
+        "correct": false
+      },
+      {
+        "city": "San Francisco",
+        "date": "2026-11-29",
+        "call": "64\u00b0 to 65\u00b0",
+        "actual": 67,
+        "actualUnit": "F",
+        "actualF": 67.0,
+        "correct": false
+      },
       {
         "city": "Phoenix",
         "date": "2026-11-29",
@@ -1022,42 +1058,6 @@
         "actual": 63,
         "actualUnit": "F",
         "actualF": 63.0,
-        "correct": false
-      },
-      {
-        "city": "Boston",
-        "date": "2026-11-29",
-        "call": "53\u00b0 to 54\u00b0",
-        "actual": 57,
-        "actualUnit": "F",
-        "actualF": 57.0,
-        "correct": false
-      },
-      {
-        "city": "Atlanta",
-        "date": "2026-11-29",
-        "call": "62-63\u00b0F",
-        "actual": 60,
-        "actualUnit": "F",
-        "actualF": 60.0,
-        "correct": false
-      },
-      {
-        "city": "San Diego",
-        "date": "2026-11-28",
-        "call": "75\u00b0 or below",
-        "actual": 72,
-        "actualUnit": "F",
-        "actualF": 72.0,
-        "correct": true
-      },
-      {
-        "city": "Las Vegas",
-        "date": "2026-11-28",
-        "call": "69\u00b0 to 70\u00b0",
-        "actual": 65,
-        "actualUnit": "F",
-        "actualF": 65.0,
         "correct": false
       }
     ]
