@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T15:00:41.903596Z",
-  "generatedAtMs": 1796050841903,
+  "generatedAt": "2026-11-30T15:00:42.174134Z",
+  "generatedAtMs": 1796050842174,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T15:00:41.903596Z",
-      "lastActiveMs": 1796050841903,
+      "lastActive": "2026-11-30T15:00:42.174134Z",
+      "lastActiveMs": 1796050842174,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T15:00:41.903596Z",
-      "lastActiveMs": 1796050841903,
+      "lastActive": "2026-11-30T15:00:42.174134Z",
+      "lastActiveMs": 1796050842174,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -191,17 +191,17 @@
       "lastSender": "appu",
       "kind": "desk",
       "score": {
-        "wins": 339,
+        "wins": 340,
         "losses": 87,
         "lastResult": "win",
-        "lastResultAt": 1796049945242
+        "lastResultAt": 1796050842072
       },
       "lastPostAt": 1796050501170,
       "noTrade": {
         "count": 71,
         "rate": 18.9
       },
-      "accuracy20": 80.0,
+      "accuracy20": 85.0,
       "callsToday": 60,
       "missed24h": 0,
       "eventsByHour": [
@@ -234,7 +234,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796050501185,
+      "heartbeatAt": 1796050842105,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T15:00:41.903596Z",
-      "lastActiveMs": 1796050841903,
+      "lastActive": "2026-11-30T15:00:42.174134Z",
+      "lastActiveMs": 1796050842174,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T15:00:41.903596Z",
-      "lastActiveMs": 1796050841903,
+      "lastActive": "2026-11-30T15:00:42.174134Z",
+      "lastActiveMs": 1796050842174,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T15:00:41.903596Z",
-      "lastActiveMs": 1796050841903,
+      "lastActive": "2026-11-30T15:00:42.174134Z",
+      "lastActiveMs": 1796050842174,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T15:00:41.903596Z",
-      "lastActiveMs": 1796050841903,
+      "lastActive": "2026-11-30T15:00:42.174134Z",
+      "lastActiveMs": 1796050842174,
       "events24h": 18,
       "runLive": true,
       "callingNow": true,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T15:00:41.903596Z",
-      "lastActiveMs": 1796050841903,
+      "lastActive": "2026-11-30T15:00:42.174134Z",
+      "lastActiveMs": 1796050842174,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -593,6 +593,13 @@
   ],
   "ticker": [
     {
+      "name": "ETH 15 Min",
+      "cluster": "Ethereum",
+      "sender": "system",
+      "at": 1796050842072,
+      "label": "Result settled"
+    },
+    {
       "name": "XRP 15 Min",
       "cluster": "XRP",
       "sender": "system",
@@ -640,13 +647,6 @@
       "sender": "bot",
       "at": 1796050501171,
       "label": "Call posted"
-    },
-    {
-      "name": "ETH 15 Min",
-      "cluster": "Ethereum",
-      "sender": "system",
-      "at": 1796049945242,
-      "label": "Result settled"
     },
     {
       "name": "BTC 15 Min",
@@ -1186,7 +1186,7 @@
         "bestNightDay": "2026-11-29"
       },
       "ETH 15 Min": {
-        "current": 6,
+        "current": 7,
         "kind": "win",
         "bestWins": 81,
         "bestDay": "2026-11-28",
