@@ -457,7 +457,7 @@
       "lastActiveMs": 1796047216292,
       "events24h": 6,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1795885250000
       },
-      "callCity": "Buenos Aires",
-      "callAt": 1796040015000,
+      "callCity": "Atlanta",
+      "callAt": 1796047221000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796047203000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796040015000,
+      "lastPostAt": 1796047221000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 6,
+      "callsToday": 7,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -495,7 +495,7 @@
         0,
         1,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -752,7 +752,7 @@
       },
       {
         "name": "Atlanta",
-        "call": "56-57\u00b0F",
+        "call": "58-59\u00b0F",
         "resolved": false,
         "correct": null
       },
@@ -896,7 +896,7 @@
       }
     ],
     "accuracy": 35.4,
-    "postedToday": 6,
+    "postedToday": 7,
     "cityResults": [
       {
         "city": "San Diego",
