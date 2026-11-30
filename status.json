@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T03:45:33.494514Z",
-  "generatedAtMs": 1796010333494,
+  "generatedAt": "2026-11-30T03:45:33.592396Z",
+  "generatedAtMs": 1796010333592,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T03:45:33.494514Z",
-      "lastActiveMs": 1796010333494,
+      "lastActive": "2026-11-30T03:45:33.592396Z",
+      "lastActiveMs": 1796010333592,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T03:45:33.494514Z",
-      "lastActiveMs": 1796010333494,
+      "lastActive": "2026-11-30T03:45:33.592396Z",
+      "lastActiveMs": 1796010333592,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T03:45:33.494514Z",
-      "lastActiveMs": 1796010333494,
+      "lastActive": "2026-11-30T03:45:33.592396Z",
+      "lastActiveMs": 1796010333592,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T03:45:33.494514Z",
-      "lastActiveMs": 1796010333494,
+      "lastActive": "2026-11-30T03:45:33.592396Z",
+      "lastActiveMs": 1796010333592,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -372,7 +372,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796010001277,
+      "heartbeatAt": 1796010333518,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T03:45:33.494514Z",
-      "lastActiveMs": 1796010333494,
+      "lastActive": "2026-11-30T03:45:33.592396Z",
+      "lastActiveMs": 1796010333592,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T03:45:33.494514Z",
-      "lastActiveMs": 1796010333494,
+      "lastActive": "2026-11-30T03:45:33.592396Z",
+      "lastActiveMs": 1796010333592,
       "events24h": 35,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T03:45:33.494514Z",
-      "lastActiveMs": 1796010333494,
+      "lastActive": "2026-11-30T03:45:33.592396Z",
+      "lastActiveMs": 1796010333592,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -1191,8 +1191,8 @@
       },
       "XRP 15 Min": {
         "current": 1,
-        "kind": "loss",
-        "bestWins": 75,
+        "kind": "win",
+        "bestWins": 76,
         "bestDay": "2026-11-29",
         "bestNightWins": 20,
         "bestNightDay": "2026-11-27"
