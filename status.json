@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T00:15:28.880584Z",
-  "generatedAtMs": 1795997728880,
+  "generatedAt": "2026-11-30T00:15:41.435383Z",
+  "generatedAtMs": 1795997741435,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T00:15:28.880584Z",
-      "lastActiveMs": 1795997728880,
+      "lastActive": "2026-11-30T00:15:41.435383Z",
+      "lastActiveMs": 1795997741435,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T00:15:28.880584Z",
-      "lastActiveMs": 1795997728880,
+      "lastActive": "2026-11-30T00:15:41.435383Z",
+      "lastActiveMs": 1795997741435,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T00:15:28.880584Z",
-      "lastActiveMs": 1795997728880,
+      "lastActive": "2026-11-30T00:15:41.435383Z",
+      "lastActiveMs": 1795997741435,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -260,10 +260,10 @@
       "lastSender": "sol",
       "kind": "desk",
       "score": {
-        "wins": 285,
+        "wins": 286,
         "losses": 80,
         "lastResult": "win",
-        "lastResultAt": 1795996843115
+        "lastResultAt": 1795997741270
       },
       "lastPostAt": 1795997400419,
       "noTrade": {
@@ -303,7 +303,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795997400437,
+      "heartbeatAt": 1795997741301,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T00:15:28.880584Z",
-      "lastActiveMs": 1795997728880,
+      "lastActive": "2026-11-30T00:15:41.435383Z",
+      "lastActiveMs": 1795997741435,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T00:15:28.880584Z",
-      "lastActiveMs": 1795997728880,
+      "lastActive": "2026-11-30T00:15:41.435383Z",
+      "lastActiveMs": 1795997741435,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T00:15:28.880584Z",
-      "lastActiveMs": 1795997728880,
+      "lastActive": "2026-11-30T00:15:41.435383Z",
+      "lastActiveMs": 1795997741435,
       "events24h": 32,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T00:15:28.880584Z",
-      "lastActiveMs": 1795997728880,
+      "lastActive": "2026-11-30T00:15:41.435383Z",
+      "lastActiveMs": 1795997741435,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -581,6 +581,13 @@
   ],
   "ticker": [
     {
+      "name": "SOL 15 Min",
+      "cluster": "Solana",
+      "sender": "system",
+      "at": 1795997741270,
+      "label": "Result settled"
+    },
+    {
       "name": "ETH 15 Min",
       "cluster": "Ethereum",
       "sender": "system",
@@ -628,13 +635,6 @@
       "sender": "bot",
       "at": 1795997400419,
       "label": "Call posted"
-    },
-    {
-      "name": "SOL 15 Min",
-      "cluster": "Solana",
-      "sender": "system",
-      "at": 1795996843115,
-      "label": "Result settled"
     },
     {
       "name": "BTC 15 Min",
@@ -1182,7 +1182,7 @@
         "bestNightDay": "2026-11-28"
       },
       "SOL 15 Min": {
-        "current": 6,
+        "current": 7,
         "kind": "win",
         "bestWins": 75,
         "bestDay": "2026-11-28",
