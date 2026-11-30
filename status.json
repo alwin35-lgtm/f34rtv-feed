@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1795819200000
       },
-      "callCity": "Shanghai",
-      "callAt": 1796000428000,
-      "lastError": "[SSL: SSLV3_ALERT_BAD_RECORD_MAC] sslv3 alert bad record mac (_ssl.c:2633)",
-      "lastErrorAt": 0,
+      "callCity": "Singapore",
+      "callAt": 1796000450000,
+      "lastError": null,
+      "lastErrorAt": null,
       "heartbeatAt": 1796000438000,
       "heartbeatState": null,
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796000428000,
+      "lastPostAt": 1796000450000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 34,
+      "callsToday": 35,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -506,7 +506,7 @@
         0,
         0,
         2,
-        2,
+        3,
         0,
         0,
         0
@@ -692,7 +692,7 @@
       },
       {
         "name": "Singapore",
-        "call": "32\u00b0C",
+        "call": "31\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -884,7 +884,7 @@
       }
     ],
     "accuracy": 36.4,
-    "postedToday": 34,
+    "postedToday": 35,
     "cityResults": [
       {
         "city": "Trenton",
