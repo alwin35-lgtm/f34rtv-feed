@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T17:41:16.309884Z",
-  "generatedAtMs": 1796060476309,
+  "generatedAt": "2026-11-30T17:43:16.264118Z",
+  "generatedAtMs": 1796060596264,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T17:41:16.309884Z",
-      "lastActiveMs": 1796060476309,
+      "lastActive": "2026-11-30T17:43:16.264118Z",
+      "lastActiveMs": 1796060596264,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T17:41:16.309884Z",
-      "lastActiveMs": 1796060476309,
+      "lastActive": "2026-11-30T17:43:16.264118Z",
+      "lastActiveMs": 1796060596264,
       "events24h": 95,
       "runLive": true,
       "callingNow": false,
@@ -251,9 +251,9 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T17:41:16.309884Z",
-      "lastActiveMs": 1796060476309,
-      "events24h": 95,
+      "lastActive": "2026-11-30T17:43:16.264118Z",
+      "lastActiveMs": 1796060596264,
+      "events24h": 96,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -265,13 +265,13 @@
         "lastResult": "loss",
         "lastResultAt": 1796059854507
       },
-      "lastPostAt": 1796059584994,
+      "lastPostAt": 1796060581716,
       "noTrade": {
         "count": 62,
         "rate": 16.0
       },
       "accuracy20": 80.0,
-      "callsToday": 70,
+      "callsToday": 71,
       "missed24h": 0,
       "eventsByHour": [
         4,
@@ -291,7 +291,7 @@
         4,
         4,
         4,
-        3,
+        4,
         4,
         4,
         4,
@@ -303,8 +303,8 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796060120860,
-      "heartbeatState": "running",
+      "heartbeatAt": 1796060581732,
+      "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
     },
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T17:41:16.309884Z",
-      "lastActiveMs": 1796060476309,
+      "lastActive": "2026-11-30T17:43:16.264118Z",
+      "lastActiveMs": 1796060596264,
       "events24h": 95,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T17:41:16.309884Z",
-      "lastActiveMs": 1796060476309,
+      "lastActive": "2026-11-30T17:43:16.264118Z",
+      "lastActiveMs": 1796060596264,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T17:41:16.309884Z",
-      "lastActiveMs": 1796060476309,
+      "lastActive": "2026-11-30T17:43:16.264118Z",
+      "lastActiveMs": 1796060596264,
       "events24h": 28,
       "runLive": true,
       "callingNow": false,
@@ -524,16 +524,16 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T17:41:16.309884Z",
-      "lastActiveMs": 1796060476309,
+      "lastActive": "2026-11-30T17:43:16.264118Z",
+      "lastActiveMs": 1796060596264,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Private desk",
       "lastSender": "kalshi",
       "kind": "desk",
-      "lastPostAt": 1796060440492,
-      "heartbeatAt": 1796060440492,
+      "lastPostAt": 1796060587903,
+      "heartbeatAt": 1796060587903,
       "heartbeatState": "running",
       "stale": false,
       "alert": null,
@@ -593,6 +593,13 @@
   ],
   "ticker": [
     {
+      "name": "SOL 15 Min",
+      "cluster": "Solana",
+      "sender": "bot",
+      "at": 1796060581716,
+      "label": "Call posted"
+    },
+    {
       "name": "BTC 15 Min",
       "cluster": "Bitcoin",
       "sender": "bot",
@@ -647,21 +654,14 @@
       "sender": "bot",
       "at": 1796059585002,
       "label": "Call posted"
-    },
-    {
-      "name": "SOL 15 Min",
-      "cluster": "Solana",
-      "sender": "bot",
-      "at": 1796059584994,
-      "label": "Call posted"
     }
   ],
   "stats": {
     "botCount": 7,
     "working": 7,
-    "active10m": 3,
+    "active10m": 4,
     "active24h": 6,
-    "events24h": 409
+    "events24h": 410
   },
   "schema": 2,
   "weather": {
