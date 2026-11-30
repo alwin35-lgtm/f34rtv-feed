@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T19:15:16.284189Z",
-  "generatedAtMs": 1796066116284,
+  "generatedAt": "2026-11-30T19:15:24.535811Z",
+  "generatedAtMs": 1796066124535,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T19:15:16.284189Z",
-      "lastActiveMs": 1796066116284,
+      "lastActive": "2026-11-30T19:15:24.535811Z",
+      "lastActiveMs": 1796066124535,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T19:15:16.284189Z",
-      "lastActiveMs": 1796066116284,
+      "lastActive": "2026-11-30T19:15:24.535811Z",
+      "lastActiveMs": 1796066124535,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T19:15:16.284189Z",
-      "lastActiveMs": 1796066116284,
+      "lastActive": "2026-11-30T19:15:24.535811Z",
+      "lastActiveMs": 1796066124535,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T19:15:16.284189Z",
-      "lastActiveMs": 1796066116284,
+      "lastActive": "2026-11-30T19:15:24.535811Z",
+      "lastActiveMs": 1796066124535,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -329,10 +329,10 @@
       "lastSender": "xrp",
       "kind": "desk",
       "score": {
-        "wins": 338,
+        "wins": 339,
         "losses": 104,
-        "lastResult": "loss",
-        "lastResultAt": 1796065225202
+        "lastResult": "win",
+        "lastResultAt": 1796066124434
       },
       "lastPostAt": 1796065801051,
       "noTrade": {
@@ -372,7 +372,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796065801068,
+      "heartbeatAt": 1796066124460,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T19:15:16.284189Z",
-      "lastActiveMs": 1796066116284,
+      "lastActive": "2026-11-30T19:15:24.535811Z",
+      "lastActiveMs": 1796066124535,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T19:15:16.284189Z",
-      "lastActiveMs": 1796066116284,
+      "lastActive": "2026-11-30T19:15:24.535811Z",
+      "lastActiveMs": 1796066124535,
       "events24h": 28,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T19:15:16.284189Z",
-      "lastActiveMs": 1796066116284,
+      "lastActive": "2026-11-30T19:15:24.535811Z",
+      "lastActiveMs": 1796066124535,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -593,6 +593,13 @@
   ],
   "ticker": [
     {
+      "name": "XRP 15 Min",
+      "cluster": "XRP",
+      "sender": "system",
+      "at": 1796066124434,
+      "label": "Result settled"
+    },
+    {
       "name": "BTC 15 Min",
       "cluster": "Bitcoin",
       "sender": "bot",
@@ -621,17 +628,10 @@
       "label": "Call posted"
     },
     {
-      "name": "XRP 15 Min",
-      "cluster": "XRP",
-      "sender": "system",
-      "at": 1796065225202,
-      "label": "Result settled"
-    },
-    {
       "name": "ETH 15 Min",
       "cluster": "Ethereum",
       "sender": "system",
-      "at": 1796065225203,
+      "at": 1796065225202,
       "label": "Result settled"
     },
     {
@@ -1202,8 +1202,8 @@
         "bestNightDay": "2026-11-29"
       },
       "XRP 15 Min": {
-        "current": 2,
-        "kind": "loss",
+        "current": 1,
+        "kind": "win",
         "bestWins": 78,
         "bestDay": "2026-11-29",
         "bestNightWins": 20,
