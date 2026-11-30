@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T00:22:16.291345Z",
-  "generatedAtMs": 1795998136291,
+  "generatedAt": "2026-11-30T00:25:16.322549Z",
+  "generatedAtMs": 1795998316322,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T00:22:16.291345Z",
-      "lastActiveMs": 1795998136291,
+      "lastActive": "2026-11-30T00:25:16.322549Z",
+      "lastActiveMs": 1795998316322,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -127,13 +127,13 @@
         "lastResult": "win",
         "lastResultAt": 1795997725075
       },
-      "lastPostAt": 1795997401501,
+      "lastPostAt": 1795998301774,
       "noTrade": {
         "count": 73,
-        "rate": 23.1
+        "rate": 23.0
       },
       "accuracy20": 85.0,
-      "callsToday": 1,
+      "callsToday": 2,
       "missed24h": 0,
       "eventsByHour": [
         4,
@@ -165,7 +165,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795997725102,
+      "heartbeatAt": 1795998301791,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T00:22:16.291345Z",
-      "lastActiveMs": 1795998136291,
+      "lastActive": "2026-11-30T00:25:16.322549Z",
+      "lastActiveMs": 1795998316322,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -196,13 +196,13 @@
         "lastResult": "win",
         "lastResultAt": 1795997728772
       },
-      "lastPostAt": 1795997405089,
+      "lastPostAt": 1795998301650,
       "noTrade": {
         "count": 71,
-        "rate": 22.5
+        "rate": 22.4
       },
       "accuracy20": 90.0,
-      "callsToday": 1,
+      "callsToday": 2,
       "missed24h": 0,
       "eventsByHour": [
         4,
@@ -234,7 +234,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795997728803,
+      "heartbeatAt": 1795998301668,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T00:22:16.291345Z",
-      "lastActiveMs": 1795998136291,
+      "lastActive": "2026-11-30T00:25:16.322549Z",
+      "lastActiveMs": 1795998316322,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -265,13 +265,13 @@
         "lastResult": "win",
         "lastResultAt": 1795997741270
       },
-      "lastPostAt": 1795997400419,
+      "lastPostAt": 1795998302175,
       "noTrade": {
         "count": 62,
-        "rate": 19.5
+        "rate": 19.4
       },
       "accuracy20": 85.0,
-      "callsToday": 1,
+      "callsToday": 2,
       "missed24h": 0,
       "eventsByHour": [
         4,
@@ -303,7 +303,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795997741301,
+      "heartbeatAt": 1795998302193,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T00:22:16.291345Z",
-      "lastActiveMs": 1795998136291,
+      "lastActive": "2026-11-30T00:25:16.322549Z",
+      "lastActiveMs": 1795998316322,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -334,13 +334,13 @@
         "lastResult": "loss",
         "lastResultAt": 1795997725523
       },
-      "lastPostAt": 1795997401804,
+      "lastPostAt": 1795998301563,
       "noTrade": {
         "count": 66,
-        "rate": 20.9
+        "rate": 20.8
       },
       "accuracy20": 75.0,
-      "callsToday": 1,
+      "callsToday": 2,
       "missed24h": 0,
       "eventsByHour": [
         4,
@@ -372,7 +372,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1795997725560,
+      "heartbeatAt": 1795998301583,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T00:22:16.291345Z",
-      "lastActiveMs": 1795998136291,
+      "lastActive": "2026-11-30T00:25:16.322549Z",
+      "lastActiveMs": 1795998316322,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T00:22:16.291345Z",
-      "lastActiveMs": 1795998136291,
+      "lastActive": "2026-11-30T00:25:16.322549Z",
+      "lastActiveMs": 1795998316322,
       "events24h": 32,
       "runLive": true,
       "callingNow": false,
@@ -524,16 +524,16 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T00:22:16.291345Z",
-      "lastActiveMs": 1795998136291,
+      "lastActive": "2026-11-30T00:25:16.322549Z",
+      "lastActiveMs": 1795998316322,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Private desk",
       "lastSender": "kalshi",
       "kind": "desk",
-      "lastPostAt": 1795997526248,
-      "heartbeatAt": 1795997526248,
+      "lastPostAt": 1795998306545,
+      "heartbeatAt": 1795998306545,
       "heartbeatState": "running",
       "stale": false,
       "alert": null,
@@ -583,6 +583,34 @@
     {
       "name": "SOL 15 Min",
       "cluster": "Solana",
+      "sender": "bot",
+      "at": 1795998302175,
+      "label": "Call posted"
+    },
+    {
+      "name": "BTC 15 Min",
+      "cluster": "Bitcoin",
+      "sender": "bot",
+      "at": 1795998301774,
+      "label": "Call posted"
+    },
+    {
+      "name": "ETH 15 Min",
+      "cluster": "Ethereum",
+      "sender": "bot",
+      "at": 1795998301650,
+      "label": "Call posted"
+    },
+    {
+      "name": "XRP 15 Min",
+      "cluster": "XRP",
+      "sender": "bot",
+      "at": 1795998301563,
+      "label": "Call posted"
+    },
+    {
+      "name": "SOL 15 Min",
+      "cluster": "Solana",
       "sender": "system",
       "at": 1795997741270,
       "label": "Result settled"
@@ -614,40 +642,12 @@
       "sender": "bot",
       "at": 1795997405089,
       "label": "Call posted"
-    },
-    {
-      "name": "XRP 15 Min",
-      "cluster": "XRP",
-      "sender": "bot",
-      "at": 1795997401804,
-      "label": "Call posted"
-    },
-    {
-      "name": "BTC 15 Min",
-      "cluster": "Bitcoin",
-      "sender": "bot",
-      "at": 1795997401501,
-      "label": "Call posted"
-    },
-    {
-      "name": "SOL 15 Min",
-      "cluster": "Solana",
-      "sender": "bot",
-      "at": 1795997400419,
-      "label": "Call posted"
-    },
-    {
-      "name": "BTC 15 Min",
-      "cluster": "Bitcoin",
-      "sender": "bot",
-      "at": 1795996502698,
-      "label": "Call posted"
     }
   ],
   "stats": {
     "botCount": 7,
     "working": 7,
-    "active10m": 1,
+    "active10m": 6,
     "active24h": 6,
     "events24h": 416
   },
