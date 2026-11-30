@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T08:00:16.311139Z",
-  "generatedAtMs": 1796025616311,
+  "generatedAt": "2026-11-30T08:00:26.600930Z",
+  "generatedAtMs": 1796025626600,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T08:00:16.311139Z",
-      "lastActiveMs": 1796025616311,
+      "lastActive": "2026-11-30T08:00:26.600930Z",
+      "lastActiveMs": 1796025626600,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T08:00:16.311139Z",
-      "lastActiveMs": 1796025616311,
+      "lastActive": "2026-11-30T08:00:26.600930Z",
+      "lastActiveMs": 1796025626600,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T08:00:16.311139Z",
-      "lastActiveMs": 1796025616311,
+      "lastActive": "2026-11-30T08:00:26.600930Z",
+      "lastActiveMs": 1796025626600,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T08:00:16.311139Z",
-      "lastActiveMs": 1796025616311,
+      "lastActive": "2026-11-30T08:00:26.600930Z",
+      "lastActiveMs": 1796025626600,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -329,10 +329,10 @@
       "lastSender": "xrp",
       "kind": "desk",
       "score": {
-        "wins": 307,
+        "wins": 308,
         "losses": 90,
         "lastResult": "win",
-        "lastResultAt": 1796024742114
+        "lastResultAt": 1796025626484
       },
       "lastPostAt": 1796025302205,
       "noTrade": {
@@ -372,7 +372,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796025302221,
+      "heartbeatAt": 1796025626517,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T08:00:16.311139Z",
-      "lastActiveMs": 1796025616311,
+      "lastActive": "2026-11-30T08:00:26.600930Z",
+      "lastActiveMs": 1796025626600,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,9 +453,9 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T08:00:16.311139Z",
-      "lastActiveMs": 1796025616311,
-      "events24h": 1,
+      "lastActive": "2026-11-30T08:00:26.600930Z",
+      "lastActiveMs": 1796025626600,
+      "events24h": 2,
       "runLive": true,
       "callingNow": true,
       "doingNow": "Running live",
@@ -470,8 +470,8 @@
       "callCity": "Munich",
       "callAt": 1796025621000,
       "lastError": null,
-      "lastErrorAt": null,
-      "heartbeatAt": 1796025614000,
+      "lastErrorAt": 0,
+      "heartbeatAt": 1796025623000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T08:00:16.311139Z",
-      "lastActiveMs": 1796025616311,
+      "lastActive": "2026-11-30T08:00:26.600930Z",
+      "lastActiveMs": 1796025626600,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -595,6 +595,13 @@
     {
       "name": "XRP 15 Min",
       "cluster": "XRP",
+      "sender": "system",
+      "at": 1796025626484,
+      "label": "Result settled"
+    },
+    {
+      "name": "XRP 15 Min",
+      "cluster": "XRP",
       "sender": "bot",
       "at": 1796025302205,
       "label": "Call posted"
@@ -619,13 +626,6 @@
       "sender": "bot",
       "at": 1796025301080,
       "label": "Call posted"
-    },
-    {
-      "name": "XRP 15 Min",
-      "cluster": "XRP",
-      "sender": "system",
-      "at": 1796024742114,
-      "label": "Result settled"
     },
     {
       "name": "ETH 15 Min",
@@ -661,7 +661,7 @@
     "working": 7,
     "active10m": 6,
     "active24h": 6,
-    "events24h": 385
+    "events24h": 386
   },
   "schema": 2,
   "weather": {
@@ -1202,7 +1202,7 @@
         "bestNightDay": "2026-11-29"
       },
       "XRP 15 Min": {
-        "current": 2,
+        "current": 3,
         "kind": "win",
         "bestWins": 78,
         "bestDay": "2026-11-29",
