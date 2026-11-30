@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T16:55:16.649599Z",
-  "generatedAtMs": 1796057716649,
+  "generatedAt": "2026-11-30T16:59:16.325562Z",
+  "generatedAtMs": 1796057956325,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T16:55:16.649599Z",
-      "lastActiveMs": 1796057716649,
+      "lastActive": "2026-11-30T16:59:16.325562Z",
+      "lastActiveMs": 1796057956325,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T16:55:16.649599Z",
-      "lastActiveMs": 1796057716649,
+      "lastActive": "2026-11-30T16:59:16.325562Z",
+      "lastActiveMs": 1796057956325,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T16:55:16.649599Z",
-      "lastActiveMs": 1796057716649,
+      "lastActive": "2026-11-30T16:59:16.325562Z",
+      "lastActiveMs": 1796057956325,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T16:55:16.649599Z",
-      "lastActiveMs": 1796057716649,
+      "lastActive": "2026-11-30T16:59:16.325562Z",
+      "lastActiveMs": 1796057956325,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T16:55:16.649599Z",
-      "lastActiveMs": 1796057716649,
+      "lastActive": "2026-11-30T16:59:16.325562Z",
+      "lastActiveMs": 1796057956325,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,11 +453,11 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T16:55:16.649599Z",
-      "lastActiveMs": 1796057716649,
+      "lastActive": "2026-11-30T16:59:16.325562Z",
+      "lastActiveMs": 1796057956325,
       "events24h": 24,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1795885250000
       },
-      "callCity": "Phoenix",
-      "callAt": 1796054424000,
+      "callCity": "San Francisco",
+      "callAt": 1796058015000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796055021000,
       "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796054424000,
+      "lastPostAt": 1796058015000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 24,
+      "callsToday": 25,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -498,7 +498,7 @@
         9,
         7,
         2,
-        0,
+        1,
         0,
         0,
         0,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T16:55:16.649599Z",
-      "lastActiveMs": 1796057716649,
+      "lastActive": "2026-11-30T16:59:16.325562Z",
+      "lastActiveMs": 1796057956325,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -782,7 +782,7 @@
       },
       {
         "name": "San Francisco",
-        "call": "61\u00b0 to 62\u00b0",
+        "call": "62\u00b0 to 63\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -896,7 +896,7 @@
       }
     ],
     "accuracy": 35.4,
-    "postedToday": 24,
+    "postedToday": 25,
     "cityResults": [
       {
         "city": "San Diego",
