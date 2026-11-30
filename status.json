@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1795885250000
       },
-      "callCity": "Chicago",
-      "callAt": 1796050810000,
-      "lastError": "[SSL: SSLV3_ALERT_BAD_RECORD_MAC] sslv3 alert bad record mac (_ssl.c:2633)",
-      "lastErrorAt": 0,
+      "callCity": "Austin",
+      "callAt": 1796050827000,
+      "lastError": null,
+      "lastErrorAt": null,
       "heartbeatAt": 1796050818000,
       "heartbeatState": null,
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796050810000,
+      "lastPostAt": 1796050827000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 16,
+      "callsToday": 17,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -496,7 +496,7 @@
         1,
         0,
         9,
-        1,
+        2,
         0,
         0,
         0,
@@ -776,7 +776,7 @@
       },
       {
         "name": "Austin",
-        "call": "64\u00b0 to 65\u00b0",
+        "call": "71\u00b0 to 72\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -896,7 +896,7 @@
       }
     ],
     "accuracy": 35.4,
-    "postedToday": 16,
+    "postedToday": 17,
     "cityResults": [
       {
         "city": "San Diego",
