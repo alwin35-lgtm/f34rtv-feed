@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T17:31:19.245432Z",
-  "generatedAtMs": 1796059879245,
+  "generatedAt": "2026-11-30T17:37:26.965031Z",
+  "generatedAtMs": 1796060246965,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T17:31:19.245432Z",
-      "lastActiveMs": 1796059879245,
+      "lastActive": "2026-11-30T17:37:26.965031Z",
+      "lastActiveMs": 1796060246965,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -165,8 +165,8 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796059857620,
-      "heartbeatState": "posted",
+      "heartbeatAt": 1796060120862,
+      "heartbeatState": "running",
       "webhookQuarantined": false,
       "stale": false
     },
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T17:31:19.245432Z",
-      "lastActiveMs": 1796059879245,
+      "lastActive": "2026-11-30T17:37:26.965031Z",
+      "lastActiveMs": 1796060246965,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -234,8 +234,8 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796059857944,
-      "heartbeatState": "posted",
+      "heartbeatAt": 1796060120862,
+      "heartbeatState": "running",
       "webhookQuarantined": false,
       "stale": false
     },
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T17:31:19.245432Z",
-      "lastActiveMs": 1796059879245,
+      "lastActive": "2026-11-30T17:37:26.965031Z",
+      "lastActiveMs": 1796060246965,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -303,8 +303,8 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796059856768,
-      "heartbeatState": "posted",
+      "heartbeatAt": 1796060120860,
+      "heartbeatState": "running",
       "webhookQuarantined": false,
       "stale": false
     },
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T17:31:19.245432Z",
-      "lastActiveMs": 1796059879245,
+      "lastActive": "2026-11-30T17:37:26.965031Z",
+      "lastActiveMs": 1796060246965,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -372,8 +372,8 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796059857801,
-      "heartbeatState": "posted",
+      "heartbeatAt": 1796060120860,
+      "heartbeatState": "running",
       "webhookQuarantined": false,
       "stale": false
     },
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T17:31:19.245432Z",
-      "lastActiveMs": 1796059879245,
+      "lastActive": "2026-11-30T17:37:26.965031Z",
+      "lastActiveMs": 1796060246965,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T17:31:19.245432Z",
-      "lastActiveMs": 1796059879245,
+      "lastActive": "2026-11-30T17:37:26.965031Z",
+      "lastActiveMs": 1796060246965,
       "events24h": 28,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T17:31:19.245432Z",
-      "lastActiveMs": 1796059879245,
+      "lastActive": "2026-11-30T17:37:26.965031Z",
+      "lastActiveMs": 1796060246965,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -659,7 +659,7 @@
   "stats": {
     "botCount": 7,
     "working": 7,
-    "active10m": 5,
+    "active10m": 1,
     "active24h": 6,
     "events24h": 412
   },
