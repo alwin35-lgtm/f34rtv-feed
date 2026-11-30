@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T15:27:16.321665Z",
-  "generatedAtMs": 1796052436321,
+  "generatedAt": "2026-11-30T15:30:24.909424Z",
+  "generatedAtMs": 1796052624909,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T15:27:16.321665Z",
-      "lastActiveMs": 1796052436321,
+      "lastActive": "2026-11-30T15:30:24.909424Z",
+      "lastActiveMs": 1796052624909,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T15:27:16.321665Z",
-      "lastActiveMs": 1796052436321,
+      "lastActive": "2026-11-30T15:30:24.909424Z",
+      "lastActiveMs": 1796052624909,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -192,16 +192,16 @@
       "kind": "desk",
       "score": {
         "wins": 341,
-        "losses": 87,
-        "lastResult": "win",
-        "lastResultAt": 1796051742860
+        "losses": 88,
+        "lastResult": "loss",
+        "lastResultAt": 1796052624789
       },
       "lastPostAt": 1796052301201,
       "noTrade": {
         "count": 71,
         "rate": 18.8
       },
-      "accuracy20": 85.0,
+      "accuracy20": 80.0,
       "callsToday": 62,
       "missed24h": 0,
       "eventsByHour": [
@@ -234,7 +234,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796052301219,
+      "heartbeatAt": 1796052624817,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T15:27:16.321665Z",
-      "lastActiveMs": 1796052436321,
+      "lastActive": "2026-11-30T15:30:24.909424Z",
+      "lastActiveMs": 1796052624909,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-11-30T15:27:16.321665Z",
-      "lastActiveMs": 1796052436321,
+      "lastActive": "2026-11-30T15:30:24.909424Z",
+      "lastActiveMs": 1796052624909,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-11-30T15:27:16.321665Z",
-      "lastActiveMs": 1796052436321,
+      "lastActive": "2026-11-30T15:30:24.909424Z",
+      "lastActiveMs": 1796052624909,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-11-30T15:27:16.321665Z",
-      "lastActiveMs": 1796052436321,
+      "lastActive": "2026-11-30T15:30:24.909424Z",
+      "lastActiveMs": 1796052624909,
       "events24h": 22,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-11-30T15:27:16.321665Z",
-      "lastActiveMs": 1796052436321,
+      "lastActive": "2026-11-30T15:30:24.909424Z",
+      "lastActiveMs": 1796052624909,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -593,6 +593,13 @@
   ],
   "ticker": [
     {
+      "name": "ETH 15 Min",
+      "cluster": "Ethereum",
+      "sender": "system",
+      "at": 1796052624789,
+      "label": "Result settled"
+    },
+    {
       "name": "BTC 15 Min",
       "cluster": "Bitcoin",
       "sender": "bot",
@@ -625,13 +632,6 @@
       "cluster": "Bitcoin",
       "sender": "system",
       "at": 1796051742997,
-      "label": "Result settled"
-    },
-    {
-      "name": "ETH 15 Min",
-      "cluster": "Ethereum",
-      "sender": "system",
-      "at": 1796051742860,
       "label": "Result settled"
     },
     {
@@ -1186,8 +1186,8 @@
         "bestNightDay": "2026-11-29"
       },
       "ETH 15 Min": {
-        "current": 8,
-        "kind": "win",
+        "current": 1,
+        "kind": "loss",
         "bestWins": 81,
         "bestDay": "2026-11-28",
         "bestNightWins": 21,
