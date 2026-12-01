@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T13:29:16.288299Z",
-  "generatedAtMs": 1796131756288,
+  "generatedAt": "2026-12-01T13:30:16.286666Z",
+  "generatedAtMs": 1796131816286,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T13:29:16.288299Z",
-      "lastActiveMs": 1796131756288,
+      "lastActive": "2026-12-01T13:30:16.286666Z",
+      "lastActiveMs": 1796131816286,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,9 +182,9 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T13:29:16.288299Z",
-      "lastActiveMs": 1796131756288,
-      "events24h": 97,
+      "lastActive": "2026-12-01T13:30:16.286666Z",
+      "lastActiveMs": 1796131816286,
+      "events24h": 96,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -218,7 +218,7 @@
         4,
         4,
         4,
-        5,
+        4,
         4,
         4,
         4,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T13:29:16.288299Z",
-      "lastActiveMs": 1796131756288,
+      "lastActive": "2026-12-01T13:30:16.286666Z",
+      "lastActiveMs": 1796131816286,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,9 +320,9 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T13:29:16.288299Z",
-      "lastActiveMs": 1796131756288,
-      "events24h": 97,
+      "lastActive": "2026-12-01T13:30:16.286666Z",
+      "lastActiveMs": 1796131816286,
+      "events24h": 96,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -356,7 +356,7 @@
         4,
         4,
         4,
-        5,
+        4,
         4,
         4,
         4,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-01T13:29:16.288299Z",
-      "lastActiveMs": 1796131756288,
+      "lastActive": "2026-12-01T13:30:16.286666Z",
+      "lastActiveMs": 1796131816286,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-01T13:29:16.288299Z",
-      "lastActiveMs": 1796131756288,
+      "lastActive": "2026-12-01T13:30:16.286666Z",
+      "lastActiveMs": 1796131816286,
       "events24h": 6,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-01T13:29:16.288299Z",
-      "lastActiveMs": 1796131756288,
+      "lastActive": "2026-12-01T13:30:16.286666Z",
+      "lastActiveMs": 1796131816286,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -662,7 +662,7 @@
     "working": 7,
     "active10m": 6,
     "active24h": 6,
-    "events24h": 392
+    "events24h": 390
   },
   "schema": 2,
   "weather": {
