@@ -467,8 +467,8 @@
         "lastResult": "win",
         "lastResultAt": 1795971651000
       },
-      "callCity": "Dallas",
-      "callAt": 1796137244000,
+      "callCity": "Minneapolis",
+      "callAt": 1796137255000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796137236000,
@@ -477,13 +477,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796137244000,
+      "lastPostAt": 1796137255000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 50.0,
-      "callsToday": 18,
+      "callsToday": 19,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -496,7 +496,7 @@
         1,
         0,
         8,
-        4,
+        5,
         0,
         0,
         0,
@@ -849,7 +849,7 @@
       },
       {
         "name": "Minneapolis",
-        "call": "47\u00b0 to 48\u00b0",
+        "call": "52\u00b0 to 53\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.2,
-    "postedToday": 18,
+    "postedToday": 19,
     "cityResults": [
       {
         "city": "San Diego",
