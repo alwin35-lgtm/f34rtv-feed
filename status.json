@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1795971651000
       },
-      "callCity": "New Orleans",
-      "callAt": 1796137271000,
+      "callCity": "Oklahoma City",
+      "callAt": 1796137281000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796137272000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796137271000,
+      "lastPostAt": 1796137281000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 50.0,
-      "callsToday": 20,
+      "callsToday": 21,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -496,7 +496,7 @@
         1,
         0,
         8,
-        6,
+        7,
         0,
         0,
         0,
@@ -861,7 +861,7 @@
       },
       {
         "name": "Oklahoma City",
-        "call": "62\u00b0 to 63\u00b0",
+        "call": "68\u00b0 to 69\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.2,
-    "postedToday": 20,
+    "postedToday": 21,
     "cityResults": [
       {
         "city": "San Diego",
