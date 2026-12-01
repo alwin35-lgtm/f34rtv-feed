@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1795971651000
       },
-      "callCity": "Denver",
-      "callAt": 1796140811000,
+      "callCity": "Phoenix",
+      "callAt": 1796140822000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796140813000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796140811000,
+      "lastPostAt": 1796140822000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 50.0,
-      "callsToday": 23,
+      "callsToday": 24,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -497,7 +497,7 @@
         0,
         8,
         8,
-        1,
+        2,
         0,
         0,
         0,
@@ -867,7 +867,7 @@
       },
       {
         "name": "Phoenix",
-        "call": "79\u00b0 to 80\u00b0",
+        "call": "64\u00b0 to 65\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.2,
-    "postedToday": 23,
+    "postedToday": 24,
     "cityResults": [
       {
         "city": "San Diego",
