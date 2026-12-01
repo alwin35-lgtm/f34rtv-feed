@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T20:45:25.740742Z",
-  "generatedAtMs": 1796157925740,
+  "generatedAt": "2026-12-01T20:45:37.176676Z",
+  "generatedAtMs": 1796157937176,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T20:45:25.740742Z",
-      "lastActiveMs": 1796157925740,
+      "lastActive": "2026-12-01T20:45:37.176676Z",
+      "lastActiveMs": 1796157937176,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T20:45:25.740742Z",
-      "lastActiveMs": 1796157925740,
+      "lastActive": "2026-12-01T20:45:37.176676Z",
+      "lastActiveMs": 1796157937176,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T20:45:25.740742Z",
-      "lastActiveMs": 1796157925740,
+      "lastActive": "2026-12-01T20:45:37.176676Z",
+      "lastActiveMs": 1796157937176,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -260,17 +260,17 @@
       "lastSender": "sol",
       "kind": "desk",
       "score": {
-        "wins": 421,
+        "wins": 422,
         "losses": 122,
         "lastResult": "win",
-        "lastResultAt": 1796157028049
+        "lastResultAt": 1796157937070
       },
       "lastPostAt": 1796157604833,
       "noTrade": {
         "count": 62,
         "rate": 12.5
       },
-      "accuracy20": 75.0,
+      "accuracy20": 80.0,
       "callsToday": 83,
       "missed24h": 0,
       "eventsByHour": [
@@ -303,7 +303,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796157604852,
+      "heartbeatAt": 1796157937104,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T20:45:25.740742Z",
-      "lastActiveMs": 1796157925740,
+      "lastActive": "2026-12-01T20:45:37.176676Z",
+      "lastActiveMs": 1796157937176,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-01T20:45:25.740742Z",
-      "lastActiveMs": 1796157925740,
+      "lastActive": "2026-12-01T20:45:37.176676Z",
+      "lastActiveMs": 1796157937176,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-01T20:45:25.740742Z",
-      "lastActiveMs": 1796157925740,
+      "lastActive": "2026-12-01T20:45:37.176676Z",
+      "lastActiveMs": 1796157937176,
       "events24h": 28,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-01T20:45:25.740742Z",
-      "lastActiveMs": 1796157925740,
+      "lastActive": "2026-12-01T20:45:37.176676Z",
+      "lastActiveMs": 1796157937176,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -594,6 +594,13 @@
   ],
   "ticker": [
     {
+      "name": "SOL 15 Min",
+      "cluster": "Solana",
+      "sender": "system",
+      "at": 1796157937070,
+      "label": "Result settled"
+    },
+    {
       "name": "ETH 15 Min",
       "cluster": "Ethereum",
       "sender": "system",
@@ -634,13 +641,6 @@
       "sender": "bot",
       "at": 1796157601505,
       "label": "Call posted"
-    },
-    {
-      "name": "SOL 15 Min",
-      "cluster": "Solana",
-      "sender": "system",
-      "at": 1796157028049,
-      "label": "Result settled"
     },
     {
       "name": "BTC 15 Min",
@@ -1195,7 +1195,7 @@
         "bestNightDay": "2026-11-30"
       },
       "SOL 15 Min": {
-        "current": 6,
+        "current": 7,
         "kind": "win",
         "bestWins": 78,
         "bestDay": "2026-11-29",
