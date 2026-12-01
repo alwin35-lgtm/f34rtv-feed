@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T12:15:41.955026Z",
-  "generatedAtMs": 1796127341955,
+  "generatedAt": "2026-12-01T12:15:45.539914Z",
+  "generatedAtMs": 1796127345539,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T12:15:41.955026Z",
-      "lastActiveMs": 1796127341955,
+      "lastActive": "2026-12-01T12:15:45.539914Z",
+      "lastActiveMs": 1796127345539,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T12:15:41.955026Z",
-      "lastActiveMs": 1796127341955,
+      "lastActive": "2026-12-01T12:15:45.539914Z",
+      "lastActiveMs": 1796127345539,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -191,17 +191,17 @@
       "lastSender": "appu",
       "kind": "desk",
       "score": {
-        "wins": 411,
+        "wins": 412,
         "losses": 100,
         "lastResult": "win",
-        "lastResultAt": 1796126441742
+        "lastResultAt": 1796127345408
       },
       "lastPostAt": 1796127003751,
       "noTrade": {
         "count": 71,
         "rate": 15.4
       },
-      "accuracy20": 85.0,
+      "accuracy20": 90.0,
       "callsToday": 49,
       "missed24h": 0,
       "eventsByHour": [
@@ -234,7 +234,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796127003771,
+      "heartbeatAt": 1796127345444,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T12:15:41.955026Z",
-      "lastActiveMs": 1796127341955,
+      "lastActive": "2026-12-01T12:15:45.539914Z",
+      "lastActiveMs": 1796127345539,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-01T12:15:41.955026Z",
-      "lastActiveMs": 1796127341955,
+      "lastActive": "2026-12-01T12:15:45.539914Z",
+      "lastActiveMs": 1796127345539,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-01T12:15:41.955026Z",
-      "lastActiveMs": 1796127341955,
+      "lastActive": "2026-12-01T12:15:45.539914Z",
+      "lastActiveMs": 1796127345539,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-01T12:15:41.955026Z",
-      "lastActiveMs": 1796127341955,
+      "lastActive": "2026-12-01T12:15:45.539914Z",
+      "lastActiveMs": 1796127345539,
       "events24h": 6,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-01T12:15:41.955026Z",
-      "lastActiveMs": 1796127341955,
+      "lastActive": "2026-12-01T12:15:45.539914Z",
+      "lastActiveMs": 1796127345539,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -594,6 +594,13 @@
   ],
   "ticker": [
     {
+      "name": "ETH 15 Min",
+      "cluster": "Ethereum",
+      "sender": "system",
+      "at": 1796127345408,
+      "label": "Result settled"
+    },
+    {
       "name": "SOL 15 Min",
       "cluster": "Solana",
       "sender": "system",
@@ -641,13 +648,6 @@
       "sender": "bot",
       "at": 1796127001071,
       "label": "Call posted"
-    },
-    {
-      "name": "ETH 15 Min",
-      "cluster": "Ethereum",
-      "sender": "system",
-      "at": 1796126441742,
-      "label": "Result settled"
     },
     {
       "name": "ETH 15 Min",
@@ -1187,7 +1187,7 @@
         "bestNightDay": "2026-11-30"
       },
       "ETH 15 Min": {
-        "current": 6,
+        "current": 7,
         "kind": "win",
         "bestWins": 81,
         "bestDay": "2026-11-28",
