@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1796058045000
       },
-      "callCity": "Washington DC",
-      "callAt": 1796220070000,
+      "callCity": "Newark",
+      "callAt": 1796220082000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796220072000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796220070000,
+      "lastPostAt": 1796220082000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 12,
+      "callsToday": 13,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -495,7 +495,7 @@
         0,
         1,
         0,
-        6,
+        7,
         0,
         0,
         0,
@@ -837,7 +837,7 @@
       },
       {
         "name": "Newark",
-        "call": "49\u00b0 to 50\u00b0",
+        "call": "55\u00b0 to 56\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.7,
-    "postedToday": 12,
+    "postedToday": 13,
     "cityResults": [
       {
         "city": "San Diego",
