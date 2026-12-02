@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T13:55:16.316737Z",
-  "generatedAtMs": 1796219716316,
+  "generatedAt": "2026-12-02T14:00:16.295868Z",
+  "generatedAtMs": 1796220016295,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T13:55:16.316737Z",
-      "lastActiveMs": 1796219716316,
+      "lastActive": "2026-12-02T14:00:16.295868Z",
+      "lastActiveMs": 1796220016295,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T13:55:16.316737Z",
-      "lastActiveMs": 1796219716316,
+      "lastActive": "2026-12-02T14:00:16.295868Z",
+      "lastActiveMs": 1796220016295,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T13:55:16.316737Z",
-      "lastActiveMs": 1796219716316,
+      "lastActive": "2026-12-02T14:00:16.295868Z",
+      "lastActiveMs": 1796220016295,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T13:55:16.316737Z",
-      "lastActiveMs": 1796219716316,
+      "lastActive": "2026-12-02T14:00:16.295868Z",
+      "lastActiveMs": 1796220016295,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-02T13:55:16.316737Z",
-      "lastActiveMs": 1796219716316,
+      "lastActive": "2026-12-02T14:00:16.295868Z",
+      "lastActiveMs": 1796220016295,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,11 +453,11 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-02T13:55:16.316737Z",
-      "lastActiveMs": 1796219716316,
-      "events24h": 6,
+      "lastActive": "2026-12-02T14:00:16.295868Z",
+      "lastActiveMs": 1796220016295,
+      "events24h": 7,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1796058045000
       },
-      "callCity": "Buenos Aires",
-      "callAt": 1796212810000,
+      "callCity": "Atlanta",
+      "callAt": 1796220016000,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796217014000,
-      "heartbeatState": "idle",
+      "heartbeatAt": 1796220004000,
+      "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796212810000,
+      "lastPostAt": 1796220016000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 6,
+      "callsToday": 7,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -495,7 +495,7 @@
         0,
         1,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-02T13:55:16.316737Z",
-      "lastActiveMs": 1796219716316,
+      "lastActive": "2026-12-02T14:00:16.295868Z",
+      "lastActiveMs": 1796220016295,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -662,7 +662,7 @@
     "working": 7,
     "active10m": 6,
     "active24h": 6,
-    "events24h": 390
+    "events24h": 391
   },
   "schema": 2,
   "weather": {
@@ -753,7 +753,7 @@
       },
       {
         "name": "Atlanta",
-        "call": "60-61\u00b0F",
+        "call": "64-65\u00b0F",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.7,
-    "postedToday": 6,
+    "postedToday": 7,
     "cityResults": [
       {
         "city": "San Diego",
