@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T23:58:16.361431Z",
-  "generatedAtMs": 1796255896361,
+  "generatedAt": "2026-12-02T23:59:16.300437Z",
+  "generatedAtMs": 1796255956300,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -103,18 +103,18 @@
   "bots": [
     {
       "id": "c6707f9c-e5bc-4e23-951f-5ac2598fd486",
-      "name": "BTC 15 Min",
+      "name": "BTC 5 Min",
       "short": "BTC",
       "cluster": "Bitcoin",
       "theme": "Markets",
-      "role": "Tracks 15-minute Bitcoin market activity.",
+      "role": "Tracks 5-minute Bitcoin market activity.",
       "color": "#f5a524",
       "position": {
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T23:58:16.361431Z",
-      "lastActiveMs": 1796255896361,
+      "lastActive": "2026-12-02T23:59:16.300437Z",
+      "lastActiveMs": 1796255956300,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -172,18 +172,18 @@
     },
     {
       "id": "c6987f43-6f1d-4881-a7c0-b09dd99ca96a",
-      "name": "ETH 15 Min",
+      "name": "ETH 5 Min",
       "short": "ETH",
       "cluster": "Ethereum",
       "theme": "Markets",
-      "role": "Tracks 15-minute Ethereum market activity.",
+      "role": "Tracks 5-minute Ethereum market activity.",
       "color": "#7aa2ff",
       "position": {
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T23:58:16.361431Z",
-      "lastActiveMs": 1796255896361,
+      "lastActive": "2026-12-02T23:59:16.300437Z",
+      "lastActiveMs": 1796255956300,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -241,18 +241,18 @@
     },
     {
       "id": "5cba0fb2-765d-4cc2-aadb-acce08f5e3fb",
-      "name": "SOL 15 Min",
+      "name": "SOL 5 Min",
       "short": "SOL",
       "cluster": "Solana",
       "theme": "Markets",
-      "role": "Tracks 15-minute Solana market activity.",
+      "role": "Tracks 5-minute Solana market activity.",
       "color": "#3eecc0",
       "position": {
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T23:58:16.361431Z",
-      "lastActiveMs": 1796255896361,
+      "lastActive": "2026-12-02T23:59:16.300437Z",
+      "lastActiveMs": 1796255956300,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -310,18 +310,18 @@
     },
     {
       "id": "a7f2c1d8-4b93-4e6a-9c15-2e8b0d7f3a64",
-      "name": "XRP 15 Min",
+      "name": "XRP 5 Min",
       "short": "XRP",
       "cluster": "XRP",
       "theme": "Markets",
-      "role": "Tracks 15-minute XRP market activity.",
+      "role": "Tracks 5-minute XRP market activity.",
       "color": "#d6e2ee",
       "position": {
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T23:58:16.361431Z",
-      "lastActiveMs": 1796255896361,
+      "lastActive": "2026-12-02T23:59:16.300437Z",
+      "lastActiveMs": 1796255956300,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-02T23:58:16.361431Z",
-      "lastActiveMs": 1796255896361,
+      "lastActive": "2026-12-02T23:59:16.300437Z",
+      "lastActiveMs": 1796255956300,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-02T23:58:16.361431Z",
-      "lastActiveMs": 1796255896361,
+      "lastActive": "2026-12-02T23:59:16.300437Z",
+      "lastActiveMs": 1796255956300,
       "events24h": 28,
       "runLive": true,
       "callingNow": false,
@@ -518,14 +518,14 @@
       "short": "Kalshi",
       "cluster": "Kalshi",
       "theme": "Markets",
-      "role": "Best capped call from the 15-minute desks. One bet a day.",
+      "role": "Best capped call from the 5-minute desks. One bet a day.",
       "color": "#2E8EFF",
       "position": {
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-02T23:58:16.361431Z",
-      "lastActiveMs": 1796255896361,
+      "lastActive": "2026-12-02T23:59:16.300437Z",
+      "lastActiveMs": 1796255956300,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -594,28 +594,28 @@
   ],
   "ticker": [
     {
-      "name": "BTC 15 Min",
+      "name": "BTC 5 Min",
       "cluster": "Bitcoin",
       "sender": "bot",
       "at": 1796255704109,
       "label": "Call posted"
     },
     {
-      "name": "XRP 15 Min",
+      "name": "XRP 5 Min",
       "cluster": "XRP",
       "sender": "bot",
       "at": 1796255701756,
       "label": "Call posted"
     },
     {
-      "name": "ETH 15 Min",
+      "name": "ETH 5 Min",
       "cluster": "Ethereum",
       "sender": "bot",
       "at": 1796255701034,
       "label": "Call posted"
     },
     {
-      "name": "SOL 15 Min",
+      "name": "SOL 5 Min",
       "cluster": "Solana",
       "sender": "bot",
       "at": 1796255700481,
@@ -623,38 +623,38 @@
     },
     {
       "name": "XRP 15 Min",
-      "cluster": "XRP",
+      "cluster": null,
       "sender": "system",
       "at": 1796255142345,
       "label": "Result settled"
     },
     {
+      "name": "XRP 5 Min",
+      "cluster": "XRP",
+      "sender": "system",
+      "at": 1796255142346,
+      "label": "Result settled"
+    },
+    {
       "name": "ETH 15 Min",
-      "cluster": "Ethereum",
+      "cluster": null,
       "sender": "system",
       "at": 1796255126608,
       "label": "Result settled"
     },
     {
+      "name": "ETH 5 Min",
+      "cluster": "Ethereum",
+      "sender": "system",
+      "at": 1796255126609,
+      "label": "Result settled"
+    },
+    {
       "name": "SOL 15 Min",
-      "cluster": "Solana",
+      "cluster": null,
       "sender": "system",
       "at": 1796255126095,
       "label": "Result settled"
-    },
-    {
-      "name": "BTC 15 Min",
-      "cluster": "Bitcoin",
-      "sender": "system",
-      "at": 1796255125137,
-      "label": "Result settled"
-    },
-    {
-      "name": "ETH 15 Min",
-      "cluster": "Ethereum",
-      "sender": "bot",
-      "at": 1796254802793,
-      "label": "Call posted"
     }
   ],
   "stats": {
@@ -1157,9 +1157,9 @@
     ],
     "guides": [
       {
-        "title": "15-minute markets",
+        "title": "5-minute markets",
         "lines": [
-          "Paper calls every 15 minutes with window, strike and confidence",
+          "Paper calls every 5 minutes with window, strike and confidence",
           "Check each bot's W-L record before increasing size",
           "Judge an edge only after 50+ settled calls",
           "Compare hit rate with the price you pay",
@@ -1178,7 +1178,7 @@
       }
     ],
     "streaks": {
-      "BTC 15 Min": {
+      "BTC 5 Min": {
         "current": 1,
         "kind": "loss",
         "bestWins": 79,
@@ -1186,7 +1186,7 @@
         "bestNightWins": 21,
         "bestNightDay": "2026-11-30"
       },
-      "ETH 15 Min": {
+      "ETH 5 Min": {
         "current": 1,
         "kind": "loss",
         "bestWins": 81,
@@ -1194,7 +1194,7 @@
         "bestNightWins": 22,
         "bestNightDay": "2026-11-30"
       },
-      "SOL 15 Min": {
+      "SOL 5 Min": {
         "current": 6,
         "kind": "win",
         "bestWins": 78,
@@ -1202,7 +1202,7 @@
         "bestNightWins": 22,
         "bestNightDay": "2026-11-29"
       },
-      "XRP 15 Min": {
+      "XRP 5 Min": {
         "current": 6,
         "kind": "win",
         "bestWins": 78,
