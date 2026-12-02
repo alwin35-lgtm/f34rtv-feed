@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1796058045000
       },
-      "callCity": "Houston",
-      "callAt": 1796223620000,
+      "callCity": "Austin",
+      "callAt": 1796223630000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796223621000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796223620000,
+      "lastPostAt": 1796223630000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 16,
+      "callsToday": 17,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -496,7 +496,7 @@
         1,
         0,
         8,
-        2,
+        3,
         0,
         0,
         0,
@@ -777,7 +777,7 @@
       },
       {
         "name": "Austin",
-        "call": "77\u00b0 to 78\u00b0",
+        "call": "81\u00b0 to 82\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.7,
-    "postedToday": 16,
+    "postedToday": 17,
     "cityResults": [
       {
         "city": "San Diego",
