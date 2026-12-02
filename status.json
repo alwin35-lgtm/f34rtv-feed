@@ -457,7 +457,7 @@
       "lastActiveMs": 1796169616268,
       "events24h": 28,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1795971651000
       },
-      "callCity": "San Diego",
-      "callAt": 1796144450000,
-      "lastError": "[SSL: SSLV3_ALERT_BAD_RECORD_MAC] sslv3 alert bad record mac (_ssl.c:2633)",
-      "lastErrorAt": 0,
+      "callCity": "Tokyo",
+      "callAt": 1796169618000,
+      "lastError": null,
+      "lastErrorAt": null,
       "heartbeatAt": 1796169610000,
       "heartbeatState": null,
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796144450000,
+      "lastPostAt": 1796169618000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 50.0,
-      "callsToday": 28,
+      "callsToday": 29,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -505,7 +505,7 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -681,7 +681,7 @@
       },
       {
         "name": "Tokyo",
-        "call": "18\u00b0C",
+        "call": "19\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.2,
-    "postedToday": 28,
+    "postedToday": 29,
     "cityResults": [
       {
         "city": "San Diego",
