@@ -457,7 +457,7 @@
       "lastActiveMs": 1796173216291,
       "events24h": 29,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1795971651000
       },
-      "callCity": "Tokyo",
-      "callAt": 1796169618000,
+      "callCity": "Hong Kong",
+      "callAt": 1796173217000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796173205000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796169618000,
+      "lastPostAt": 1796173217000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 50.0,
-      "callsToday": 29,
+      "callsToday": 30,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -506,7 +506,7 @@
         0,
         0,
         1,
-        0,
+        1,
         0,
         0,
         0
@@ -687,7 +687,7 @@
       },
       {
         "name": "Hong Kong",
-        "call": "26\u00b0C",
+        "call": "28\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.2,
-    "postedToday": 29,
+    "postedToday": 30,
     "cityResults": [
       {
         "city": "San Diego",
