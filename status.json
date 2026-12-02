@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T07:10:16.288045Z",
-  "generatedAtMs": 1796195416288,
+  "generatedAt": "2026-12-02T07:11:16.288863Z",
+  "generatedAtMs": 1796195476288,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T07:10:16.288045Z",
-      "lastActiveMs": 1796195416288,
+      "lastActive": "2026-12-02T07:11:16.288863Z",
+      "lastActiveMs": 1796195476288,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T07:10:16.288045Z",
-      "lastActiveMs": 1796195416288,
+      "lastActive": "2026-12-02T07:11:16.288863Z",
+      "lastActiveMs": 1796195476288,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T07:10:16.288045Z",
-      "lastActiveMs": 1796195416288,
+      "lastActive": "2026-12-02T07:11:16.288863Z",
+      "lastActiveMs": 1796195476288,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T07:10:16.288045Z",
-      "lastActiveMs": 1796195416288,
+      "lastActive": "2026-12-02T07:11:16.288863Z",
+      "lastActiveMs": 1796195476288,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-02T07:10:16.288045Z",
-      "lastActiveMs": 1796195416288,
+      "lastActive": "2026-12-02T07:11:16.288863Z",
+      "lastActiveMs": 1796195476288,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-02T07:10:16.288045Z",
-      "lastActiveMs": 1796195416288,
+      "lastActive": "2026-12-02T07:11:16.288863Z",
+      "lastActiveMs": 1796195476288,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -463,16 +463,16 @@
       "kind": "desk",
       "score": {
         "wins": 41,
-        "losses": 62,
+        "losses": 63,
         "lastResult": "loss",
-        "lastResultAt": 1796050877000
+        "lastResultAt": 1796054424000
       },
       "callCity": "Singapore",
       "callAt": 1796173249000,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796195405000,
-      "heartbeatState": "running",
+      "heartbeatAt": 1796195421000,
+      "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
@@ -482,7 +482,7 @@
         "count": 0,
         "rate": 0.0
       },
-      "accuracy20": 40.0,
+      "accuracy20": 35.0,
       "callsToday": 0,
       "missed24h": 0,
       "eventsByHour": [
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-02T07:10:16.288045Z",
-      "lastActiveMs": 1796195416288,
+      "lastActive": "2026-12-02T07:11:16.288863Z",
+      "lastActiveMs": 1796195476288,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
