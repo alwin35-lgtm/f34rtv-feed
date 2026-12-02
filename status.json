@@ -467,29 +467,29 @@
         "lastResult": "loss",
         "lastResultAt": 1796054424000
       },
-      "callCity": "Madrid",
-      "callAt": 1796198426000,
+      "callCity": "Warsaw",
+      "callAt": 1796198436000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796198428000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796198426000,
+      "lastPostAt": 1796198436000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 2,
+      "callsToday": 3,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
-        2,
+        3,
         0,
         0,
         0,
@@ -729,7 +729,7 @@
       },
       {
         "name": "Warsaw",
-        "call": "0\u00b0C",
+        "call": "2\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 39.4,
-    "postedToday": 2,
+    "postedToday": 3,
     "cityResults": [
       {
         "city": "Phoenix",
