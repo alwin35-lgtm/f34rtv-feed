@@ -467,29 +467,29 @@
         "lastResult": "loss",
         "lastResultAt": 1796054424000
       },
-      "callCity": "Paris",
-      "callAt": 1796198410000,
-      "lastError": "[SSL: SSLV3_ALERT_BAD_RECORD_MAC] sslv3 alert bad record mac (_ssl.c:2633)",
-      "lastErrorAt": 0,
+      "callCity": "Madrid",
+      "callAt": 1796198426000,
+      "lastError": null,
+      "lastErrorAt": null,
       "heartbeatAt": 1796198419000,
       "heartbeatState": null,
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796198410000,
+      "lastPostAt": 1796198426000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 1,
+      "callsToday": 2,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
-        1,
+        2,
         0,
         0,
         0,
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 39.4,
-    "postedToday": 1,
+    "postedToday": 2,
     "cityResults": [
       {
         "city": "Phoenix",
