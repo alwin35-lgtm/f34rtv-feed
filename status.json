@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1796058045000
       },
-      "callCity": "Miami",
-      "callAt": 1796220038000,
+      "callCity": "Philadelphia",
+      "callAt": 1796220049000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796220040000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796220038000,
+      "lastPostAt": 1796220049000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 9,
+      "callsToday": 10,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -495,7 +495,7 @@
         0,
         1,
         0,
-        3,
+        4,
         0,
         0,
         0,
@@ -819,7 +819,7 @@
       },
       {
         "name": "Philadelphia",
-        "call": "51\u00b0 to 52\u00b0",
+        "call": "57\u00b0 to 58\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.7,
-    "postedToday": 9,
+    "postedToday": 10,
     "cityResults": [
       {
         "city": "San Diego",
