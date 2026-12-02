@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T10:30:24.939745Z",
-  "generatedAtMs": 1796207424939,
+  "generatedAt": "2026-12-02T10:30:25.214961Z",
+  "generatedAtMs": 1796207425214,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T10:30:24.939745Z",
-      "lastActiveMs": 1796207424939,
+      "lastActive": "2026-12-02T10:30:25.214961Z",
+      "lastActiveMs": 1796207425214,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T10:30:24.939745Z",
-      "lastActiveMs": 1796207424939,
+      "lastActive": "2026-12-02T10:30:25.214961Z",
+      "lastActiveMs": 1796207425214,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T10:30:24.939745Z",
-      "lastActiveMs": 1796207424939,
+      "lastActive": "2026-12-02T10:30:25.214961Z",
+      "lastActiveMs": 1796207425214,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T10:30:24.939745Z",
-      "lastActiveMs": 1796207424939,
+      "lastActive": "2026-12-02T10:30:25.214961Z",
+      "lastActiveMs": 1796207425214,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -329,17 +329,17 @@
       "lastSender": "xrp",
       "kind": "desk",
       "score": {
-        "wins": 456,
+        "wins": 457,
         "losses": 143,
         "lastResult": "win",
-        "lastResultAt": 1796206540670
+        "lastResultAt": 1796207425114
       },
       "lastPostAt": 1796207101662,
       "noTrade": {
         "count": 28,
         "rate": 5.6
       },
-      "accuracy20": 75.0,
+      "accuracy20": 80.0,
       "callsToday": 42,
       "missed24h": 0,
       "eventsByHour": [
@@ -372,7 +372,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796207101691,
+      "heartbeatAt": 1796207425138,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-02T10:30:24.939745Z",
-      "lastActiveMs": 1796207424939,
+      "lastActive": "2026-12-02T10:30:25.214961Z",
+      "lastActiveMs": 1796207425214,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-02T10:30:24.939745Z",
-      "lastActiveMs": 1796207424939,
+      "lastActive": "2026-12-02T10:30:25.214961Z",
+      "lastActiveMs": 1796207425214,
       "events24h": 5,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-02T10:30:24.939745Z",
-      "lastActiveMs": 1796207424939,
+      "lastActive": "2026-12-02T10:30:25.214961Z",
+      "lastActiveMs": 1796207425214,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -594,6 +594,13 @@
   ],
   "ticker": [
     {
+      "name": "XRP 15 Min",
+      "cluster": "XRP",
+      "sender": "system",
+      "at": 1796207425114,
+      "label": "Result settled"
+    },
+    {
       "name": "BTC 15 Min",
       "cluster": "Bitcoin",
       "sender": "system",
@@ -634,13 +641,6 @@
       "sender": "bot",
       "at": 1796207100998,
       "label": "Call posted"
-    },
-    {
-      "name": "XRP 15 Min",
-      "cluster": "XRP",
-      "sender": "system",
-      "at": 1796206540670,
-      "label": "Result settled"
     },
     {
       "name": "ETH 15 Min",
@@ -1203,7 +1203,7 @@
         "bestNightDay": "2026-11-29"
       },
       "XRP 15 Min": {
-        "current": 10,
+        "current": 11,
         "kind": "win",
         "bestWins": 78,
         "bestDay": "2026-11-29",
