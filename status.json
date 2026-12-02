@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T04:30:26.332062Z",
-  "generatedAtMs": 1796185826332,
+  "generatedAt": "2026-12-02T04:30:26.866525Z",
+  "generatedAtMs": 1796185826866,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T04:30:26.332062Z",
-      "lastActiveMs": 1796185826332,
+      "lastActive": "2026-12-02T04:30:26.866525Z",
+      "lastActiveMs": 1796185826866,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T04:30:26.332062Z",
-      "lastActiveMs": 1796185826332,
+      "lastActive": "2026-12-02T04:30:26.866525Z",
+      "lastActiveMs": 1796185826866,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T04:30:26.332062Z",
-      "lastActiveMs": 1796185826332,
+      "lastActive": "2026-12-02T04:30:26.866525Z",
+      "lastActiveMs": 1796185826866,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-02T04:30:26.332062Z",
-      "lastActiveMs": 1796185826332,
+      "lastActive": "2026-12-02T04:30:26.866525Z",
+      "lastActiveMs": 1796185826866,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -329,17 +329,17 @@
       "lastSender": "xrp",
       "kind": "desk",
       "score": {
-        "wins": 437,
+        "wins": 438,
         "losses": 138,
         "lastResult": "win",
-        "lastResultAt": 1796184924916
+        "lastResultAt": 1796185826764
       },
       "lastPostAt": 1796185503200,
       "noTrade": {
         "count": 48,
         "rate": 9.6
       },
-      "accuracy20": 80.0,
+      "accuracy20": 85.0,
       "callsToday": 18,
       "missed24h": 0,
       "eventsByHour": [
@@ -372,7 +372,7 @@
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796185503285,
+      "heartbeatAt": 1796185826787,
       "heartbeatState": "posted",
       "webhookQuarantined": false,
       "stale": false
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-02T04:30:26.332062Z",
-      "lastActiveMs": 1796185826332,
+      "lastActive": "2026-12-02T04:30:26.866525Z",
+      "lastActiveMs": 1796185826866,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-02T04:30:26.332062Z",
-      "lastActiveMs": 1796185826332,
+      "lastActive": "2026-12-02T04:30:26.866525Z",
+      "lastActiveMs": 1796185826866,
       "events24h": 33,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-02T04:30:26.332062Z",
-      "lastActiveMs": 1796185826332,
+      "lastActive": "2026-12-02T04:30:26.866525Z",
+      "lastActiveMs": 1796185826866,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -594,6 +594,13 @@
   ],
   "ticker": [
     {
+      "name": "XRP 15 Min",
+      "cluster": "XRP",
+      "sender": "system",
+      "at": 1796185826764,
+      "label": "Result settled"
+    },
+    {
       "name": "SOL 15 Min",
       "cluster": "Solana",
       "sender": "system",
@@ -640,13 +647,6 @@
       "cluster": "Bitcoin",
       "sender": "system",
       "at": 1796184925340,
-      "label": "Result settled"
-    },
-    {
-      "name": "XRP 15 Min",
-      "cluster": "XRP",
-      "sender": "system",
-      "at": 1796184924916,
       "label": "Result settled"
     },
     {
@@ -1203,7 +1203,7 @@
         "bestNightDay": "2026-11-29"
       },
       "XRP 15 Min": {
-        "current": 2,
+        "current": 3,
         "kind": "win",
         "bestWins": 78,
         "bestDay": "2026-11-29",
