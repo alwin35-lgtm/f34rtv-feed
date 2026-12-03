@@ -457,7 +457,7 @@
       "lastActiveMs": 1796284800358,
       "events24h": 0,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,29 +467,29 @@
         "lastResult": "loss",
         "lastResultAt": 1796140822000
       },
-      "callCity": "Beijing",
-      "callAt": 1796259634000,
-      "lastError": "<urlopen error [Errno 32] Broken pipe>",
-      "lastErrorAt": 0,
+      "callCity": "Paris",
+      "callAt": 1796284809000,
+      "lastError": null,
+      "lastErrorAt": null,
       "heartbeatAt": 1796281826000,
       "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796259634000,
+      "lastPostAt": 1796284809000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 0,
+      "callsToday": 1,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -711,7 +711,7 @@
       },
       {
         "name": "Paris",
-        "call": "10\u00b0C",
+        "call": "8\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 38.9,
-    "postedToday": 0,
+    "postedToday": 1,
     "cityResults": [
       {
         "city": "Phoenix",
