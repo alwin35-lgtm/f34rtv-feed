@@ -457,7 +457,7 @@
       "lastActiveMs": 1796288400336,
       "events24h": 5,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,30 +467,30 @@
         "lastResult": "loss",
         "lastResultAt": 1796144450000
       },
-      "callCity": "Milan",
-      "callAt": 1796284848000,
+      "callCity": "London",
+      "callAt": 1796288409000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796285428000,
       "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796284848000,
+      "lastPostAt": 1796288409000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 5,
+      "callsToday": 6,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
         5,
-        0,
+        1,
         0,
         0,
         0,
@@ -741,7 +741,7 @@
       },
       {
         "name": "London",
-        "call": "11\u00b0C",
+        "call": "12\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 38.5,
-    "postedToday": 5,
+    "postedToday": 6,
     "cityResults": [
       {
         "city": "San Diego",
