@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T07:04:16.307473Z",
-  "generatedAtMs": 1796281456307,
+  "generatedAt": "2026-12-03T07:05:00.355952Z",
+  "generatedAtMs": 1796281500355,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T07:04:16.307473Z",
-      "lastActiveMs": 1796281456307,
+      "lastActive": "2026-12-03T07:05:00.355952Z",
+      "lastActiveMs": 1796281500355,
       "events24h": 68,
       "runLive": true,
       "callingNow": false,
@@ -123,9 +123,9 @@
       "kind": "desk",
       "score": {
         "wins": 50,
-        "losses": 31,
-        "lastResult": "win",
-        "lastResultAt": 1796281200169
+        "losses": 32,
+        "lastResult": "loss",
+        "lastResultAt": 1796281500247
       },
       "lastPostAt": 1796255704109,
       "noTrade": {
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T07:04:16.307473Z",
-      "lastActiveMs": 1796281456307,
+      "lastActive": "2026-12-03T07:05:00.355952Z",
+      "lastActiveMs": 1796281500355,
       "events24h": 68,
       "runLive": true,
       "callingNow": false,
@@ -191,10 +191,10 @@
       "lastSender": "appu",
       "kind": "desk",
       "score": {
-        "wins": 47,
+        "wins": 48,
         "losses": 33,
         "lastResult": "win",
-        "lastResultAt": 1796281200110
+        "lastResultAt": 1796281500265
       },
       "lastPostAt": 1796255701034,
       "noTrade": {
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T07:04:16.307473Z",
-      "lastActiveMs": 1796281456307,
+      "lastActive": "2026-12-03T07:05:00.355952Z",
+      "lastActiveMs": 1796281500355,
       "events24h": 68,
       "runLive": true,
       "callingNow": false,
@@ -260,10 +260,10 @@
       "lastSender": "sol",
       "kind": "desk",
       "score": {
-        "wins": 40,
+        "wins": 41,
         "losses": 39,
-        "lastResult": "loss",
-        "lastResultAt": 1796281200121
+        "lastResult": "win",
+        "lastResultAt": 1796281500264
       },
       "lastPostAt": 1796255700481,
       "noTrade": {
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T07:04:16.307473Z",
-      "lastActiveMs": 1796281456307,
+      "lastActive": "2026-12-03T07:05:00.355952Z",
+      "lastActiveMs": 1796281500355,
       "events24h": 68,
       "runLive": true,
       "callingNow": false,
@@ -330,9 +330,9 @@
       "kind": "desk",
       "score": {
         "wins": 49,
-        "losses": 33,
-        "lastResult": "win",
-        "lastResultAt": 1796281200118
+        "losses": 34,
+        "lastResult": "loss",
+        "lastResultAt": 1796281500256
       },
       "lastPostAt": 1796255701756,
       "noTrade": {
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-03T07:04:16.307473Z",
-      "lastActiveMs": 1796281456307,
+      "lastActive": "2026-12-03T07:05:00.355952Z",
+      "lastActiveMs": 1796281500355,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-03T07:04:16.307473Z",
-      "lastActiveMs": 1796281456307,
+      "lastActive": "2026-12-03T07:05:00.355952Z",
+      "lastActiveMs": 1796281500355,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-03T07:04:16.307473Z",
-      "lastActiveMs": 1796281456307,
+      "lastActive": "2026-12-03T07:05:00.355952Z",
+      "lastActiveMs": 1796281500355,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -594,31 +594,31 @@
   ],
   "ticker": [
     {
-      "name": "BTC 5 Min",
-      "cluster": "Bitcoin",
+      "name": "ETH 5 Min",
+      "cluster": "Ethereum",
       "sender": "system",
-      "at": 1796281200169,
+      "at": 1796281500265,
       "label": "Result settled"
     },
     {
       "name": "SOL 5 Min",
       "cluster": "Solana",
       "sender": "system",
-      "at": 1796281200121,
+      "at": 1796281500264,
       "label": "Result settled"
     },
     {
       "name": "XRP 5 Min",
       "cluster": "XRP",
       "sender": "system",
-      "at": 1796281200118,
+      "at": 1796281500256,
       "label": "Result settled"
     },
     {
-      "name": "ETH 5 Min",
-      "cluster": "Ethereum",
+      "name": "BTC 5 Min",
+      "cluster": "Bitcoin",
       "sender": "system",
-      "at": 1796281200110,
+      "at": 1796281500247,
       "label": "Result settled"
     },
     {
