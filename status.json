@@ -467,8 +467,8 @@
         "lastResult": "loss",
         "lastResultAt": 1796144450000
       },
-      "callCity": "San Francisco",
-      "callAt": 1796317216000,
+      "callCity": "Seattle",
+      "callAt": 1796317228000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796317205000,
@@ -477,13 +477,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796317216000,
+      "lastPostAt": 1796317228000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 26,
+      "callsToday": 27,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -498,7 +498,7 @@
         8,
         8,
         2,
-        1,
+        2,
         0,
         0,
         0,
@@ -789,7 +789,7 @@
       },
       {
         "name": "Seattle",
-        "call": "46\u00b0 to 47\u00b0",
+        "call": "48\u00b0 to 49\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 38.5,
-    "postedToday": 26,
+    "postedToday": 27,
     "cityResults": [
       {
         "city": "San Diego",
