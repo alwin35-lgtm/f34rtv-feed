@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T15:55:01.590197Z",
-  "generatedAtMs": 1796313301590,
+  "generatedAt": "2026-12-03T15:55:16.283372Z",
+  "generatedAtMs": 1796313316283,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T15:55:01.590197Z",
-      "lastActiveMs": 1796313301590,
+      "lastActive": "2026-12-03T15:55:16.283372Z",
+      "lastActiveMs": 1796313316283,
       "events24h": 32,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T15:55:01.590197Z",
-      "lastActiveMs": 1796313301590,
+      "lastActive": "2026-12-03T15:55:16.283372Z",
+      "lastActiveMs": 1796313316283,
       "events24h": 32,
       "runLive": true,
       "callingNow": false,
@@ -251,9 +251,9 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T15:55:01.590197Z",
-      "lastActiveMs": 1796313301590,
-      "events24h": 33,
+      "lastActive": "2026-12-03T15:55:16.283372Z",
+      "lastActiveMs": 1796313316283,
+      "events24h": 32,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -289,7 +289,7 @@
         0,
         0,
         0,
-        1,
+        0,
         4,
         4,
         4,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T15:55:01.590197Z",
-      "lastActiveMs": 1796313301590,
+      "lastActive": "2026-12-03T15:55:16.283372Z",
+      "lastActiveMs": 1796313316283,
       "events24h": 32,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-03T15:55:01.590197Z",
-      "lastActiveMs": 1796313301590,
+      "lastActive": "2026-12-03T15:55:16.283372Z",
+      "lastActiveMs": 1796313316283,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-03T15:55:01.590197Z",
-      "lastActiveMs": 1796313301590,
+      "lastActive": "2026-12-03T15:55:16.283372Z",
+      "lastActiveMs": 1796313316283,
       "events24h": 23,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-03T15:55:01.590197Z",
-      "lastActiveMs": 1796313301590,
+      "lastActive": "2026-12-03T15:55:16.283372Z",
+      "lastActiveMs": 1796313316283,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -662,7 +662,7 @@
     "working": 7,
     "active10m": 1,
     "active24h": 6,
-    "events24h": 152
+    "events24h": 151
   },
   "schema": 2,
   "weather": {
