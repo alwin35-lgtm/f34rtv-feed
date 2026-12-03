@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T00:00:22.775285Z",
-  "generatedAtMs": 1796256022775,
+  "generatedAt": "2026-12-03T00:00:20.569966Z",
+  "generatedAtMs": 1796256020569,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:00:22.775285Z",
-      "lastActiveMs": 1796256022775,
+      "lastActive": "2026-12-03T00:00:20.569966Z",
+      "lastActiveMs": 1796256020569,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -122,10 +122,10 @@
       "lastSender": "appu",
       "kind": "desk",
       "score": {
-        "wins": 512,
+        "wins": 511,
         "losses": 145,
         "lastResult": "win",
-        "lastResultAt": 1796256022674
+        "lastResultAt": 1796256016296
       },
       "lastPostAt": 1796255704109,
       "noTrade": {
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:00:22.775285Z",
-      "lastActiveMs": 1796256022775,
+      "lastActive": "2026-12-03T00:00:20.569966Z",
+      "lastActiveMs": 1796256020569,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:00:22.775285Z",
-      "lastActiveMs": 1796256022775,
+      "lastActive": "2026-12-03T00:00:20.569966Z",
+      "lastActiveMs": 1796256020569,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:00:22.775285Z",
-      "lastActiveMs": 1796256022775,
+      "lastActive": "2026-12-03T00:00:20.569966Z",
+      "lastActiveMs": 1796256020569,
       "events24h": 96,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-03T00:00:22.775285Z",
-      "lastActiveMs": 1796256022775,
+      "lastActive": "2026-12-03T00:00:20.569966Z",
+      "lastActiveMs": 1796256020569,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-03T00:00:22.775285Z",
-      "lastActiveMs": 1796256022775,
+      "lastActive": "2026-12-03T00:00:20.569966Z",
+      "lastActiveMs": 1796256020569,
       "events24h": 29,
       "runLive": true,
       "callingNow": true,
@@ -467,23 +467,23 @@
         "lastResult": "win",
         "lastResultAt": 1796058045000
       },
-      "callCity": "Tokyo",
-      "callAt": 1796256022000,
+      "callCity": "Seoul",
+      "callAt": 1796256013000,
       "lastError": null,
-      "lastErrorAt": null,
+      "lastErrorAt": 0,
       "heartbeatAt": 1796256015000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796256022000,
+      "lastPostAt": 1796256013000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 30,
+      "callsToday": 29,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -505,7 +505,7 @@
         0,
         0,
         0,
-        2,
+        1,
         0,
         0,
         0,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-03T00:00:22.775285Z",
-      "lastActiveMs": 1796256022775,
+      "lastActive": "2026-12-03T00:00:20.569966Z",
+      "lastActiveMs": 1796256020569,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -594,13 +594,6 @@
   ],
   "ticker": [
     {
-      "name": "BTC 5 Min",
-      "cluster": "Bitcoin",
-      "sender": "system",
-      "at": 1796256022674,
-      "label": "Result settled"
-    },
-    {
       "name": "XRP 5 Min",
       "cluster": "XRP",
       "sender": "system",
@@ -612,6 +605,13 @@
       "cluster": "Ethereum",
       "sender": "system",
       "at": 1796256020469,
+      "label": "Result settled"
+    },
+    {
+      "name": "BTC 5 Min",
+      "cluster": "Bitcoin",
+      "sender": "system",
+      "at": 1796256016296,
       "label": "Result settled"
     },
     {
@@ -681,7 +681,7 @@
       },
       {
         "name": "Tokyo",
-        "call": "17\u00b0C",
+        "call": "19\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.7,
-    "postedToday": 30,
+    "postedToday": 29,
     "cityResults": [
       {
         "city": "San Diego",
