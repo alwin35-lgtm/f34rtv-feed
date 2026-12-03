@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T23:25:00.337091Z",
-  "generatedAtMs": 1796340300337,
+  "generatedAt": "2026-12-03T23:25:16.284783Z",
+  "generatedAtMs": 1796340316284,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,9 +113,9 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T23:25:00.337091Z",
-      "lastActiveMs": 1796340300337,
-      "events24h": 3,
+      "lastActive": "2026-12-03T23:25:16.284783Z",
+      "lastActiveMs": 1796340316284,
+      "events24h": 2,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -159,7 +159,7 @@
         0,
         0,
         0,
-        3
+        2
       ],
       "lastMessageUrl": "channel 1574614566778966057 / message 1575321490847703041",
       "alert": null,
@@ -182,9 +182,9 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T23:25:00.337091Z",
-      "lastActiveMs": 1796340300337,
-      "events24h": 3,
+      "lastActive": "2026-12-03T23:25:16.284783Z",
+      "lastActiveMs": 1796340316284,
+      "events24h": 2,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -228,7 +228,7 @@
         0,
         0,
         0,
-        3
+        2
       ],
       "lastMessageUrl": "channel 1574652048866148352 / message 1575325263796109462",
       "alert": null,
@@ -251,9 +251,9 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T23:25:00.337091Z",
-      "lastActiveMs": 1796340300337,
-      "events24h": 3,
+      "lastActive": "2026-12-03T23:25:16.284783Z",
+      "lastActiveMs": 1796340316284,
+      "events24h": 2,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -297,7 +297,7 @@
         0,
         0,
         0,
-        3
+        2
       ],
       "lastMessageUrl": "channel 1574653818895859723 / message 1575329052431220798",
       "alert": null,
@@ -320,9 +320,9 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T23:25:00.337091Z",
-      "lastActiveMs": 1796340300337,
-      "events24h": 3,
+      "lastActive": "2026-12-03T23:25:16.284783Z",
+      "lastActiveMs": 1796340316284,
+      "events24h": 2,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -366,7 +366,7 @@
         0,
         0,
         0,
-        3
+        2
       ],
       "lastMessageUrl": "channel 1574801050634813560 / message 1575325262709657683",
       "alert": null,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-03T23:25:00.337091Z",
-      "lastActiveMs": 1796340300337,
+      "lastActive": "2026-12-03T23:25:16.284783Z",
+      "lastActiveMs": 1796340316284,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-03T23:25:00.337091Z",
-      "lastActiveMs": 1796340300337,
+      "lastActive": "2026-12-03T23:25:16.284783Z",
+      "lastActiveMs": 1796340316284,
       "events24h": 29,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-03T23:25:00.337091Z",
-      "lastActiveMs": 1796340300337,
+      "lastActive": "2026-12-03T23:25:16.284783Z",
+      "lastActiveMs": 1796340316284,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -662,7 +662,7 @@
     "working": 7,
     "active10m": 1,
     "active24h": 6,
-    "events24h": 41
+    "events24h": 37
   },
   "schema": 2,
   "weather": {
