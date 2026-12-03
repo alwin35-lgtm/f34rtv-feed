@@ -467,23 +467,23 @@
         "lastResult": "loss",
         "lastResultAt": 1796144450000
       },
-      "callCity": "Newark",
-      "callAt": 1796306474000,
+      "callCity": "Louisville",
+      "callAt": 1796306484000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796306475000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796306474000,
+      "lastPostAt": 1796306484000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 13,
+      "callsToday": 14,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -495,7 +495,7 @@
         0,
         1,
         0,
-        6,
+        7,
         0,
         0,
         0,
@@ -885,9 +885,9 @@
       },
       {
         "name": "Louisville",
-        "call": "59\u00b0 to 60\u00b0",
-        "resolved": true,
-        "correct": false
+        "call": "69\u00b0 to 70\u00b0",
+        "resolved": false,
+        "correct": null
       },
       {
         "name": "Trenton",
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 38.5,
-    "postedToday": 13,
+    "postedToday": 14,
     "cityResults": [
       {
         "city": "San Diego",
