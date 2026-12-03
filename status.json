@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T00:08:16.325025Z",
-  "generatedAtMs": 1796256496325,
+  "generatedAt": "2026-12-03T00:10:11.155289Z",
+  "generatedAtMs": 1796256611155,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,9 +113,9 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:08:16.325025Z",
-      "lastActiveMs": 1796256496325,
-      "events24h": 96,
+      "lastActive": "2026-12-03T00:10:11.155289Z",
+      "lastActiveMs": 1796256611155,
+      "events24h": 95,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -136,7 +136,7 @@
       "callsToday": 0,
       "missed24h": 0,
       "eventsByHour": [
-        4,
+        3,
         4,
         4,
         4,
@@ -182,9 +182,9 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:08:16.325025Z",
-      "lastActiveMs": 1796256496325,
-      "events24h": 96,
+      "lastActive": "2026-12-03T00:10:11.155289Z",
+      "lastActiveMs": 1796256611155,
+      "events24h": 95,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -192,9 +192,9 @@
       "kind": "desk",
       "score": {
         "wins": 521,
-        "losses": 136,
-        "lastResult": "win",
-        "lastResultAt": 1796256312806
+        "losses": 137,
+        "lastResult": "loss",
+        "lastResultAt": 1796256611035
       },
       "lastPostAt": 1796255701034,
       "noTrade": {
@@ -205,7 +205,7 @@
       "callsToday": 0,
       "missed24h": 0,
       "eventsByHour": [
-        4,
+        3,
         4,
         4,
         4,
@@ -251,9 +251,9 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:08:16.325025Z",
-      "lastActiveMs": 1796256496325,
-      "events24h": 96,
+      "lastActive": "2026-12-03T00:10:11.155289Z",
+      "lastActiveMs": 1796256611155,
+      "events24h": 95,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -274,7 +274,7 @@
       "callsToday": 0,
       "missed24h": 0,
       "eventsByHour": [
-        4,
+        3,
         4,
         4,
         4,
@@ -320,9 +320,9 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:08:16.325025Z",
-      "lastActiveMs": 1796256496325,
-      "events24h": 96,
+      "lastActive": "2026-12-03T00:10:11.155289Z",
+      "lastActiveMs": 1796256611155,
+      "events24h": 95,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
@@ -343,7 +343,7 @@
       "callsToday": 0,
       "missed24h": 0,
       "eventsByHour": [
-        4,
+        3,
         4,
         4,
         4,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-03T00:08:16.325025Z",
-      "lastActiveMs": 1796256496325,
+      "lastActive": "2026-12-03T00:10:11.155289Z",
+      "lastActiveMs": 1796256611155,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-03T00:08:16.325025Z",
-      "lastActiveMs": 1796256496325,
+      "lastActive": "2026-12-03T00:10:11.155289Z",
+      "lastActiveMs": 1796256611155,
       "events24h": 30,
       "runLive": true,
       "callingNow": true,
@@ -471,8 +471,8 @@
       "callAt": 1796256022000,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796256028000,
-      "heartbeatState": "idle",
+      "heartbeatAt": 1796256604000,
+      "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-03T00:08:16.325025Z",
-      "lastActiveMs": 1796256496325,
+      "lastActive": "2026-12-03T00:10:11.155289Z",
+      "lastActiveMs": 1796256611155,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -597,7 +597,7 @@
       "name": "ETH 5 Min",
       "cluster": "Ethereum",
       "sender": "system",
-      "at": 1796256312806,
+      "at": 1796256611035,
       "label": "Result settled"
     },
     {
@@ -662,7 +662,7 @@
     "working": 7,
     "active10m": 1,
     "active24h": 6,
-    "events24h": 414
+    "events24h": 410
   },
   "schema": 2,
   "weather": {
