@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T00:10:11.942154Z",
-  "generatedAtMs": 1796256611942,
+  "generatedAt": "2026-12-03T00:10:13.467633Z",
+  "generatedAtMs": 1796256613467,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:10:11.942154Z",
-      "lastActiveMs": 1796256611942,
+      "lastActive": "2026-12-03T00:10:13.467633Z",
+      "lastActiveMs": 1796256613467,
       "events24h": 95,
       "runLive": true,
       "callingNow": false,
@@ -122,10 +122,10 @@
       "lastSender": "appu",
       "kind": "desk",
       "score": {
-        "wins": 512,
+        "wins": 513,
         "losses": 146,
-        "lastResult": "loss",
-        "lastResultAt": 1796256311590
+        "lastResult": "win",
+        "lastResultAt": 1796256612388
       },
       "lastPostAt": 1796255704109,
       "noTrade": {
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:10:11.942154Z",
-      "lastActiveMs": 1796256611942,
+      "lastActive": "2026-12-03T00:10:13.467633Z",
+      "lastActiveMs": 1796256613467,
       "events24h": 95,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:10:11.942154Z",
-      "lastActiveMs": 1796256611942,
+      "lastActive": "2026-12-03T00:10:13.467633Z",
+      "lastActiveMs": 1796256613467,
       "events24h": 95,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-03T00:10:11.942154Z",
-      "lastActiveMs": 1796256611942,
+      "lastActive": "2026-12-03T00:10:13.467633Z",
+      "lastActiveMs": 1796256613467,
       "events24h": 95,
       "runLive": true,
       "callingNow": false,
@@ -330,9 +330,9 @@
       "kind": "desk",
       "score": {
         "wins": 500,
-        "losses": 156,
-        "lastResult": "win",
-        "lastResultAt": 1796256311874
+        "losses": 157,
+        "lastResult": "loss",
+        "lastResultAt": 1796256613377
       },
       "lastPostAt": 1796255701756,
       "noTrade": {
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-03T00:10:11.942154Z",
-      "lastActiveMs": 1796256611942,
+      "lastActive": "2026-12-03T00:10:13.467633Z",
+      "lastActiveMs": 1796256613467,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-03T00:10:11.942154Z",
-      "lastActiveMs": 1796256611942,
+      "lastActive": "2026-12-03T00:10:13.467633Z",
+      "lastActiveMs": 1796256613467,
       "events24h": 30,
       "runLive": true,
       "callingNow": true,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-03T00:10:11.942154Z",
-      "lastActiveMs": 1796256611942,
+      "lastActive": "2026-12-03T00:10:13.467633Z",
+      "lastActiveMs": 1796256613467,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -594,6 +594,20 @@
   ],
   "ticker": [
     {
+      "name": "XRP 5 Min",
+      "cluster": "XRP",
+      "sender": "system",
+      "at": 1796256613377,
+      "label": "Result settled"
+    },
+    {
+      "name": "BTC 5 Min",
+      "cluster": "Bitcoin",
+      "sender": "system",
+      "at": 1796256612388,
+      "label": "Result settled"
+    },
+    {
       "name": "SOL 5 Min",
       "cluster": "Solana",
       "sender": "system",
@@ -605,20 +619,6 @@
       "cluster": "Ethereum",
       "sender": "system",
       "at": 1796256611035,
-      "label": "Result settled"
-    },
-    {
-      "name": "XRP 5 Min",
-      "cluster": "XRP",
-      "sender": "system",
-      "at": 1796256311874,
-      "label": "Result settled"
-    },
-    {
-      "name": "BTC 5 Min",
-      "cluster": "Bitcoin",
-      "sender": "system",
-      "at": 1796256311590,
       "label": "Result settled"
     },
     {
