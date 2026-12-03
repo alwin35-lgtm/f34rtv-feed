@@ -896,9 +896,27 @@
         "correct": null
       }
     ],
-    "accuracy": 39.5,
+    "accuracy": 38.9,
     "postedToday": 0,
     "cityResults": [
+      {
+        "city": "Phoenix",
+        "date": "2026-12-02",
+        "call": "64\u00b0 to 65\u00b0",
+        "actual": 67,
+        "actualUnit": "F",
+        "actualF": 67.0,
+        "correct": false
+      },
+      {
+        "city": "Denver",
+        "date": "2026-12-02",
+        "call": "56\u00b0 to 57\u00b0",
+        "actual": 54,
+        "actualUnit": "F",
+        "actualF": 54.0,
+        "correct": false
+      },
       {
         "city": "San Antonio",
         "date": "2026-12-02",
@@ -1041,24 +1059,6 @@
         "actual": 63,
         "actualUnit": "F",
         "actualF": 63.0,
-        "correct": false
-      },
-      {
-        "city": "San Diego",
-        "date": "2026-12-01",
-        "call": "68\u00b0 to 69\u00b0",
-        "actual": 68,
-        "actualUnit": "F",
-        "actualF": 68.0,
-        "correct": true
-      },
-      {
-        "city": "Las Vegas",
-        "date": "2026-12-01",
-        "call": "62\u00b0 to 63\u00b0",
-        "actual": 66,
-        "actualUnit": "F",
-        "actualF": 66.0,
         "correct": false
       }
     ]
