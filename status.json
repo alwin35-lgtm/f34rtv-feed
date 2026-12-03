@@ -467,8 +467,8 @@
         "lastResult": "win",
         "lastResultAt": 1796058045000
       },
-      "callCity": "Hong Kong",
-      "callAt": 1796259618000,
+      "callCity": "Shanghai",
+      "callAt": 1796259626000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796259605000,
@@ -477,13 +477,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796259618000,
+      "lastPostAt": 1796259626000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 45.0,
-      "callsToday": 31,
+      "callsToday": 32,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -506,7 +506,7 @@
         0,
         0,
         2,
-        1,
+        2,
         0,
         0,
         0
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 40.7,
-    "postedToday": 31,
+    "postedToday": 32,
     "cityResults": [
       {
         "city": "San Diego",
