@@ -457,7 +457,7 @@
       "lastActiveMs": 1796342400312,
       "events24h": 29,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,23 +467,23 @@
         "lastResult": "loss",
         "lastResultAt": 1796144450000
       },
-      "callCity": "San Diego",
-      "callAt": 1796317249000,
+      "callCity": "Seoul",
+      "callAt": 1796342412000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796339428000,
       "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796317249000,
+      "lastPostAt": 1796342412000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 29,
+      "callsToday": 30,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -505,7 +505,7 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 38.5,
-    "postedToday": 29,
+    "postedToday": 30,
     "cityResults": [
       {
         "city": "San Diego",
