@@ -457,7 +457,7 @@
       "lastActiveMs": 1796385600377,
       "events24h": 6,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,23 +467,23 @@
         "lastResult": "loss",
         "lastResultAt": 1796230843000
       },
-      "callCity": "London",
-      "callAt": 1796374810000,
+      "callCity": "Buenos Aires",
+      "callAt": 1796385611000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796382618000,
       "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796374810000,
+      "lastPostAt": 1796385611000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 6,
+      "callsToday": 7,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -493,7 +493,7 @@
         1,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -771,7 +771,7 @@
       },
       {
         "name": "Buenos Aires",
-        "call": "29\u00b0C",
+        "call": "32\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 37.7,
-    "postedToday": 6,
+    "postedToday": 7,
     "cityResults": [
       {
         "city": "San Diego",
