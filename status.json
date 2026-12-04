@@ -457,7 +457,7 @@
       "lastActiveMs": 1796371200340,
       "events24h": 0,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,29 +467,29 @@
         "lastResult": "loss",
         "lastResultAt": 1796227222000
       },
-      "callCity": "Singapore",
-      "callAt": 1796346051000,
+      "callCity": "Paris",
+      "callAt": 1796371211000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796368225000,
       "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796346051000,
+      "lastPostAt": 1796371211000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 0,
+      "callsToday": 1,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -711,7 +711,7 @@
       },
       {
         "name": "Paris",
-        "call": "8\u00b0C",
+        "call": "7\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 37.4,
-    "postedToday": 0,
+    "postedToday": 1,
     "cityResults": [
       {
         "city": "Phoenix",
