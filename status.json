@@ -467,8 +467,8 @@
         "lastResult": "loss",
         "lastResultAt": 1796227222000
       },
-      "callCity": "Warsaw",
-      "callAt": 1796371238000,
+      "callCity": "Milan",
+      "callAt": 1796371247000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796371213000,
@@ -477,19 +477,19 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796371238000,
+      "lastPostAt": 1796371247000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 4,
+      "callsToday": 5,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
-        4,
+        5,
         0,
         0,
         0,
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 37.4,
-    "postedToday": 4,
+    "postedToday": 5,
     "cityResults": [
       {
         "city": "Phoenix",
