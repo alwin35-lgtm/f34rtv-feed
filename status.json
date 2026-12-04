@@ -467,8 +467,8 @@
         "lastResult": "loss",
         "lastResultAt": 1796230843000
       },
-      "callCity": "Atlanta",
-      "callAt": 1796392817000,
+      "callCity": "Toronto",
+      "callAt": 1796392826000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796392805000,
@@ -477,13 +477,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796392817000,
+      "lastPostAt": 1796392826000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 8,
+      "callsToday": 9,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -495,7 +495,7 @@
         0,
         1,
         0,
-        1,
+        2,
         0,
         0,
         0,
@@ -759,7 +759,7 @@
       },
       {
         "name": "Toronto",
-        "call": "10\u00b0C",
+        "call": "12\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 37.7,
-    "postedToday": 8,
+    "postedToday": 9,
     "cityResults": [
       {
         "city": "San Diego",
