@@ -457,7 +457,7 @@
       "lastActiveMs": 1796403600346,
       "events24h": 25,
       "runLive": true,
-      "callingNow": false,
+      "callingNow": true,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
@@ -467,23 +467,23 @@
         "lastResult": "loss",
         "lastResultAt": 1796230843000
       },
-      "callCity": "Phoenix",
-      "callAt": 1796400025000,
+      "callCity": "San Francisco",
+      "callAt": 1796403615000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796400630000,
       "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796400025000,
+      "lastPostAt": 1796403615000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 25,
+      "callsToday": 26,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -498,7 +498,7 @@
         8,
         8,
         2,
-        0,
+        1,
         0,
         0,
         0,
@@ -783,7 +783,7 @@
       },
       {
         "name": "San Francisco",
-        "call": "59\u00b0 to 60\u00b0",
+        "call": "58\u00b0 to 59\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 37.7,
-    "postedToday": 25,
+    "postedToday": 26,
     "cityResults": [
       {
         "city": "San Diego",
