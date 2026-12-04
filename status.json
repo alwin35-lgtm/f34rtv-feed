@@ -467,29 +467,29 @@
         "lastResult": "loss",
         "lastResultAt": 1796227222000
       },
-      "callCity": "Paris",
-      "callAt": 1796371211000,
+      "callCity": "Munich",
+      "callAt": 1796371220000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796371213000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796371211000,
+      "lastPostAt": 1796371220000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 30.0,
-      "callsToday": 1,
+      "callsToday": 2,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
-        1,
+        2,
         0,
         0,
         0,
@@ -717,7 +717,7 @@
       },
       {
         "name": "Munich",
-        "call": "1\u00b0C",
+        "call": "0\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 37.4,
-    "postedToday": 1,
+    "postedToday": 2,
     "cityResults": [
       {
         "city": "Phoenix",
