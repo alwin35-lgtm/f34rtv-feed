@@ -467,8 +467,8 @@
         "lastResult": "loss",
         "lastResultAt": 1796230843000
       },
-      "callCity": "Oklahoma City",
-      "callAt": 1796396500000,
+      "callCity": "San Antonio",
+      "callAt": 1796396510000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796396470000,
@@ -477,13 +477,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796396500000,
+      "lastPostAt": 1796396510000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 22,
+      "callsToday": 23,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -496,7 +496,7 @@
         1,
         0,
         8,
-        7,
+        8,
         0,
         0,
         0,
@@ -879,7 +879,7 @@
       },
       {
         "name": "San Antonio",
-        "call": "80\u00b0 to 81\u00b0",
+        "call": "83\u00b0 to 84\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 37.7,
-    "postedToday": 22,
+    "postedToday": 23,
     "cityResults": [
       {
         "city": "San Diego",
