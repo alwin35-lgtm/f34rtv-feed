@@ -467,23 +467,23 @@
         "lastResult": "loss",
         "lastResultAt": 1796230843000
       },
-      "callCity": "Newark",
-      "callAt": 1796392873000,
+      "callCity": "Louisville",
+      "callAt": 1796392883000,
       "lastError": null,
-      "lastErrorAt": 0,
+      "lastErrorAt": null,
       "heartbeatAt": 1796392874000,
       "heartbeatState": "running",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796392873000,
+      "lastPostAt": 1796392883000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 35.0,
-      "callsToday": 13,
+      "callsToday": 14,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -495,7 +495,7 @@
         0,
         1,
         0,
-        6,
+        7,
         0,
         0,
         0,
@@ -885,7 +885,7 @@
       },
       {
         "name": "Louisville",
-        "call": "69\u00b0 to 70\u00b0",
+        "call": "67\u00b0 to 68\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -897,7 +897,7 @@
       }
     ],
     "accuracy": 37.7,
-    "postedToday": 13,
+    "postedToday": 14,
     "cityResults": [
       {
         "city": "San Diego",
