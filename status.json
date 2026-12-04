@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T09:00:00.301744Z",
-  "generatedAtMs": 1796374800301,
+  "generatedAt": "2026-12-04T09:00:16.289110Z",
+  "generatedAtMs": 1796374816289,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-04T09:00:00.301744Z",
-      "lastActiveMs": 1796374800301,
+      "lastActive": "2026-12-04T09:00:16.289110Z",
+      "lastActiveMs": 1796374816289,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-04T09:00:00.301744Z",
-      "lastActiveMs": 1796374800301,
+      "lastActive": "2026-12-04T09:00:16.289110Z",
+      "lastActiveMs": 1796374816289,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-04T09:00:00.301744Z",
-      "lastActiveMs": 1796374800301,
+      "lastActive": "2026-12-04T09:00:16.289110Z",
+      "lastActiveMs": 1796374816289,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-04T09:00:00.301744Z",
-      "lastActiveMs": 1796374800301,
+      "lastActive": "2026-12-04T09:00:16.289110Z",
+      "lastActiveMs": 1796374816289,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-04T09:00:00.301744Z",
-      "lastActiveMs": 1796374800301,
+      "lastActive": "2026-12-04T09:00:16.289110Z",
+      "lastActiveMs": 1796374816289,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,9 +453,9 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-04T09:00:00.301744Z",
-      "lastActiveMs": 1796374800301,
-      "events24h": 5,
+      "lastActive": "2026-12-04T09:00:16.289110Z",
+      "lastActiveMs": 1796374816289,
+      "events24h": 6,
       "runLive": true,
       "callingNow": true,
       "doingNow": "Running live",
@@ -470,8 +470,8 @@
       "callCity": "London",
       "callAt": 1796374810000,
       "lastError": null,
-      "lastErrorAt": null,
-      "heartbeatAt": 1796371835000,
+      "lastErrorAt": 0,
+      "heartbeatAt": 1796374813000,
       "heartbeatState": "idle",
       "lastMessageUrl": null,
       "webhookQuarantined": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-04T09:00:00.301744Z",
-      "lastActiveMs": 1796374800301,
+      "lastActive": "2026-12-04T09:00:16.289110Z",
+      "lastActiveMs": 1796374816289,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -662,7 +662,7 @@
     "working": 7,
     "active10m": 1,
     "active24h": 1,
-    "events24h": 5
+    "events24h": 6
   },
   "schema": 2,
   "weather": {
