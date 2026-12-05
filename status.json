@@ -398,8 +398,8 @@
         "lastResult": "win",
         "lastResultAt": 1796313622000
       },
-      "callCity": "Munich",
-      "callAt": 1796457622000,
+      "callCity": "Madrid",
+      "callAt": 1796457630000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796454633000,
@@ -408,19 +408,19 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796457622000,
+      "lastPostAt": 1796457630000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 55.0,
-      "callsToday": 2,
+      "callsToday": 3,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
-        2,
+        3,
         0,
         0,
         0,
@@ -654,7 +654,7 @@
       },
       {
         "name": "Madrid",
-        "call": "10\u00b0C",
+        "call": "11\u00b0C",
         "resolved": false,
         "correct": null
       },
@@ -828,7 +828,7 @@
       }
     ],
     "accuracy": 39.3,
-    "postedToday": 2,
+    "postedToday": 3,
     "cityResults": [
       {
         "city": "Phoenix",
