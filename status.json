@@ -398,8 +398,8 @@
         "lastResult": "win",
         "lastResultAt": 1796317249000
       },
-      "callCity": "London",
-      "callAt": 1796461210000,
+      "callCity": "Buenos Aires",
+      "callAt": 1796472008000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796458237000,
@@ -408,13 +408,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796461210000,
+      "lastPostAt": 1796472008000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 55.0,
-      "callsToday": 6,
+      "callsToday": 7,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -424,7 +424,7 @@
         1,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -828,7 +828,7 @@
       }
     ],
     "accuracy": 39.5,
-    "postedToday": 6,
+    "postedToday": 7,
     "cityResults": [
       {
         "city": "San Diego",
