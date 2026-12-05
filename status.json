@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T07:40:00.355274Z",
-  "generatedAtMs": 1796456400355,
+  "generatedAt": "2026-12-05T07:43:16.308928Z",
+  "generatedAtMs": 1796456596308,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-05T07:40:00.355274Z",
-      "lastActiveMs": 1796456400355,
+      "lastActive": "2026-12-05T07:43:16.308928Z",
+      "lastActiveMs": 1796456596308,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.65,
         "y": 0.68
       },
-      "lastActive": "2026-12-05T07:40:00.355274Z",
-      "lastActiveMs": 1796456400355,
+      "lastActive": "2026-12-05T07:43:16.308928Z",
+      "lastActiveMs": 1796456596308,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -196,14 +196,14 @@
         "lastResult": "loss",
         "lastResultAt": 1796456100220
       },
-      "lastPostAt": 1796255701034,
+      "lastPostAt": 0,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
-      "accuracy20": 65.0,
+      "accuracy20": null,
       "callsToday": 0,
-      "missed24h": 95,
+      "missed24h": 0,
       "eventsByHour": [
         0,
         0,
@@ -230,12 +230,12 @@
         0,
         0
       ],
-      "lastMessageUrl": "channel 1574652048866148352 / message 1575325263796109462",
+      "lastMessageUrl": null,
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796255701042,
-      "heartbeatState": "posted",
+      "heartbeatAt": 0,
+      "heartbeatState": null,
       "webhookQuarantined": false,
       "stale": true
     },
@@ -251,8 +251,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-05T07:40:00.355274Z",
-      "lastActiveMs": 1796456400355,
+      "lastActive": "2026-12-05T07:43:16.308928Z",
+      "lastActiveMs": 1796456596308,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-05T07:40:00.355274Z",
-      "lastActiveMs": 1796456400355,
+      "lastActive": "2026-12-05T07:43:16.308928Z",
+      "lastActiveMs": 1796456596308,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -389,8 +389,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-05T07:40:00.355274Z",
-      "lastActiveMs": 1796456400355,
+      "lastActive": "2026-12-05T07:43:16.308928Z",
+      "lastActiveMs": 1796456596308,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -453,8 +453,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-05T07:40:00.355274Z",
-      "lastActiveMs": 1796456400355,
+      "lastActive": "2026-12-05T07:43:16.308928Z",
+      "lastActiveMs": 1796456596308,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -524,8 +524,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-05T07:40:00.355274Z",
-      "lastActiveMs": 1796456400355,
+      "lastActive": "2026-12-05T07:43:16.308928Z",
+      "lastActiveMs": 1796456596308,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -629,13 +629,6 @@
       "label": "Call posted"
     },
     {
-      "name": "ETH 5 Min",
-      "cluster": "Ethereum",
-      "sender": "bot",
-      "at": 1796255701034,
-      "label": "Call posted"
-    },
-    {
       "name": "SOL 5 Min",
       "cluster": "Solana",
       "sender": "bot",
@@ -643,17 +636,24 @@
       "label": "Call posted"
     },
     {
-      "name": "ETH 5 Min",
-      "cluster": "Ethereum",
-      "sender": "bot",
-      "at": 1796254802793,
-      "label": "Call posted"
-    },
-    {
       "name": "SOL 5 Min",
       "cluster": "Solana",
       "sender": "bot",
       "at": 1796254802196,
+      "label": "Call posted"
+    },
+    {
+      "name": "BTC 5 Min",
+      "cluster": "Bitcoin",
+      "sender": "bot",
+      "at": 1796254801785,
+      "label": "Call posted"
+    },
+    {
+      "name": "BTC 5 Min",
+      "cluster": "Bitcoin",
+      "sender": "bot",
+      "at": 1796253902509,
       "label": "Call posted"
     }
   ],
@@ -1184,14 +1184,6 @@
         "bestWins": 79,
         "bestDay": "2026-11-30",
         "bestNightWins": 21,
-        "bestNightDay": "2026-11-30"
-      },
-      "ETH 5 Min": {
-        "current": 1,
-        "kind": "loss",
-        "bestWins": 81,
-        "bestDay": "2026-11-28",
-        "bestNightWins": 22,
         "bestNightDay": "2026-11-30"
       },
       "SOL 5 Min": {
