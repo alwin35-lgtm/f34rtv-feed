@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T07:45:00.322430Z",
-  "generatedAtMs": 1796456700322,
+  "generatedAt": "2026-12-05T07:46:16.348898Z",
+  "generatedAtMs": 1796456776348,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-05T07:45:00.322430Z",
-      "lastActiveMs": 1796456700322,
+      "lastActive": "2026-12-05T07:46:16.348898Z",
+      "lastActiveMs": 1796456776348,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-05T07:45:00.322430Z",
-      "lastActiveMs": 1796456700322,
+      "lastActive": "2026-12-05T07:46:16.348898Z",
+      "lastActiveMs": 1796456776348,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -196,12 +196,12 @@
         "lastResult": "loss",
         "lastResultAt": 1796456700236
       },
-      "lastPostAt": 1796255700481,
+      "lastPostAt": 0,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
-      "accuracy20": 90.0,
+      "accuracy20": null,
       "callsToday": 0,
       "missed24h": 95,
       "eventsByHour": [
@@ -230,12 +230,12 @@
         0,
         0
       ],
-      "lastMessageUrl": "channel 1574653818895859723 / message 1575329052431220798",
+      "lastMessageUrl": null,
       "alert": null,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796255700489,
-      "heartbeatState": "posted",
+      "heartbeatAt": 0,
+      "heartbeatState": null,
       "webhookQuarantined": false,
       "stale": true
     },
@@ -251,8 +251,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-05T07:45:00.322430Z",
-      "lastActiveMs": 1796456700322,
+      "lastActive": "2026-12-05T07:46:16.348898Z",
+      "lastActiveMs": 1796456776348,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-05T07:45:00.322430Z",
-      "lastActiveMs": 1796456700322,
+      "lastActive": "2026-12-05T07:46:16.348898Z",
+      "lastActiveMs": 1796456776348,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -384,8 +384,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-05T07:45:00.322430Z",
-      "lastActiveMs": 1796456700322,
+      "lastActive": "2026-12-05T07:46:16.348898Z",
+      "lastActiveMs": 1796456776348,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -455,8 +455,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-05T07:45:00.322430Z",
-      "lastActiveMs": 1796456700322,
+      "lastActive": "2026-12-05T07:46:16.348898Z",
+      "lastActiveMs": 1796456776348,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -553,20 +553,6 @@
       "label": "Call posted"
     },
     {
-      "name": "SOL 5 Min",
-      "cluster": "Solana",
-      "sender": "bot",
-      "at": 1796255700481,
-      "label": "Call posted"
-    },
-    {
-      "name": "SOL 5 Min",
-      "cluster": "Solana",
-      "sender": "bot",
-      "at": 1796254802196,
-      "label": "Call posted"
-    },
-    {
       "name": "BTC 5 Min",
       "cluster": "Bitcoin",
       "sender": "bot",
@@ -581,10 +567,24 @@
       "label": "Call posted"
     },
     {
-      "name": "SOL 5 Min",
-      "cluster": "Solana",
+      "name": "BTC 5 Min",
+      "cluster": "Bitcoin",
       "sender": "bot",
-      "at": 1796253901983,
+      "at": 1796253002824,
+      "label": "Call posted"
+    },
+    {
+      "name": "BTC 5 Min",
+      "cluster": "Bitcoin",
+      "sender": "bot",
+      "at": 1796252102147,
+      "label": "Call posted"
+    },
+    {
+      "name": "BTC 5 Min",
+      "cluster": "Bitcoin",
+      "sender": "bot",
+      "at": 1796251201389,
       "label": "Call posted"
     }
   ],
@@ -1118,12 +1118,12 @@
         "bestNightDay": "2026-11-30"
       },
       "SOL 5 Min": {
-        "current": 6,
+        "current": 0,
         "kind": "win",
-        "bestWins": 78,
-        "bestDay": "2026-11-29",
-        "bestNightWins": 22,
-        "bestNightDay": "2026-11-29"
+        "bestWins": 0,
+        "bestDay": null,
+        "bestNightWins": 0,
+        "bestNightDay": null
       },
       "XRP 5 Min": {
         "current": 0,
