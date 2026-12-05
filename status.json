@@ -832,8 +832,8 @@
       {
         "name": "Washington DC",
         "call": "60\u00b0 to 61\u00b0",
-        "resolved": false,
-        "correct": null
+        "resolved": true,
+        "correct": true
       },
       {
         "name": "Newark",
@@ -896,9 +896,72 @@
         "correct": null
       }
     ],
-    "accuracy": 37.7,
-    "postedToday": 35,
+    "accuracy": 38.0,
+    "postedToday": 0,
     "cityResults": [
+      {
+        "city": "Trenton",
+        "date": "2026-12-04",
+        "call": "58\u00b0 to 59\u00b0",
+        "actual": 62,
+        "actualUnit": "F",
+        "actualF": 62.0,
+        "correct": false
+      },
+      {
+        "city": "Louisville",
+        "date": "2026-12-04",
+        "call": "69\u00b0 to 70\u00b0",
+        "actual": 71,
+        "actualUnit": "F",
+        "actualF": 71.0,
+        "correct": false
+      },
+      {
+        "city": "Newark",
+        "date": "2026-12-04",
+        "call": "57\u00b0 to 58\u00b0",
+        "actual": 60,
+        "actualUnit": "F",
+        "actualF": 60.0,
+        "correct": false
+      },
+      {
+        "city": "Washington DC",
+        "date": "2026-12-04",
+        "call": "60\u00b0 to 61\u00b0",
+        "actual": 60,
+        "actualUnit": "F",
+        "actualF": 60.0,
+        "correct": true
+      },
+      {
+        "city": "Boston",
+        "date": "2026-12-04",
+        "call": "52\u00b0 to 53\u00b0",
+        "actual": 53,
+        "actualUnit": "F",
+        "actualF": 53.0,
+        "correct": true
+      },
+      {
+        "city": "Miami",
+        "date": "2026-12-04",
+        "call": "84\u00b0 to 85\u00b0",
+        "actual": 84,
+        "actualUnit": "F",
+        "actualF": 84.0,
+        "correct": true
+      },
+      {
+        "city": "Atlanta",
+        "date": "2026-12-04",
+        "call": "68-69\u00b0F",
+        "actual": 66,
+        "actualUnit": "F",
+        "actualF": 66.0,
+        "correct": false
+      },
       {
         "city": "San Diego",
         "date": "2026-12-03",
@@ -996,69 +1059,6 @@
         "actual": 66,
         "actualUnit": "F",
         "actualF": 66.0,
-        "correct": false
-      },
-      {
-        "city": "Austin",
-        "date": "2026-12-03",
-        "call": "81\u00b0 to 82\u00b0",
-        "actual": 83,
-        "actualUnit": "F",
-        "actualF": 83.0,
-        "correct": false
-      },
-      {
-        "city": "Houston",
-        "date": "2026-12-03",
-        "call": "80\u00b0 to 81\u00b0",
-        "actual": 81,
-        "actualUnit": "F",
-        "actualF": 81.0,
-        "correct": true
-      },
-      {
-        "city": "Chicago",
-        "date": "2026-12-03",
-        "call": "56-57\u00b0F",
-        "actual": 59,
-        "actualUnit": "F",
-        "actualF": 59.0,
-        "correct": false
-      },
-      {
-        "city": "Trenton",
-        "date": "2026-12-03",
-        "call": "56\u00b0 to 57\u00b0",
-        "actual": 56,
-        "actualUnit": "F",
-        "actualF": 56.0,
-        "correct": true
-      },
-      {
-        "city": "Newark",
-        "date": "2026-12-03",
-        "call": "55\u00b0 to 56\u00b0",
-        "actual": 58,
-        "actualUnit": "F",
-        "actualF": 58.0,
-        "correct": false
-      },
-      {
-        "city": "Washington DC",
-        "date": "2026-12-03",
-        "call": "59\u00b0 to 60\u00b0",
-        "actual": 61,
-        "actualUnit": "F",
-        "actualF": 61.0,
-        "correct": false
-      },
-      {
-        "city": "Boston",
-        "date": "2026-12-03",
-        "call": "54\u00b0 to 55\u00b0",
-        "actual": 57,
-        "actualUnit": "F",
-        "actualF": 57.0,
         "correct": false
       }
     ]
