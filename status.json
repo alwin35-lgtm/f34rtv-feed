@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T23:56:16.291740Z",
-  "generatedAtMs": 1796601376291,
+  "generatedAt": "2026-12-06T23:57:16.317304Z",
+  "generatedAtMs": 1796601436317,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-06T23:56:16.291740Z",
-      "lastActiveMs": 1796601376291,
+      "lastActive": "2026-12-06T23:57:16.317304Z",
+      "lastActiveMs": 1796601436317,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-06T23:56:16.291740Z",
-      "lastActiveMs": 1796601376291,
+      "lastActive": "2026-12-06T23:57:16.317304Z",
+      "lastActiveMs": 1796601436317,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-06T23:56:16.291740Z",
-      "lastActiveMs": 1796601376291,
+      "lastActive": "2026-12-06T23:57:16.317304Z",
+      "lastActiveMs": 1796601436317,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-06T23:56:16.291740Z",
-      "lastActiveMs": 1796601376291,
+      "lastActive": "2026-12-06T23:57:16.317304Z",
+      "lastActiveMs": 1796601436317,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -384,17 +384,17 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-06T23:56:16.291740Z",
-      "lastActiveMs": 1796601376291,
-      "events24h": 30,
+      "lastActive": "2026-12-06T23:57:16.317304Z",
+      "lastActiveMs": 1796601436317,
+      "events24h": 0,
       "runLive": true,
       "callingNow": false,
       "doingNow": "Running live",
       "lastSender": "weather",
       "kind": "desk",
       "score": {
-        "wins": 79,
-        "losses": 114,
+        "wins": 0,
+        "losses": 0,
         "lastResult": "loss",
         "lastResultAt": 1796403643000
       },
@@ -402,34 +402,34 @@
       "callAt": 1796576447000,
       "lastError": null,
       "lastErrorAt": 0,
-      "heartbeatAt": 1796598644000,
-      "heartbeatState": "idle",
+      "heartbeatAt": 0,
+      "heartbeatState": null,
       "lastMessageUrl": null,
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796576447000,
+      "lastPostAt": 0,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
-      "accuracy20": 55.0,
-      "callsToday": 30,
+      "accuracy20": null,
+      "callsToday": 0,
       "missed24h": 0,
       "eventsByHour": [
         0,
         0,
         0,
-        5,
-        1,
         0,
         0,
-        1,
         0,
-        9,
-        8,
-        2,
-        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -455,8 +455,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-06T23:56:16.291740Z",
-      "lastActiveMs": 1796601376291,
+      "lastActive": "2026-12-06T23:57:16.317304Z",
+      "lastActiveMs": 1796601436317,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -593,7 +593,7 @@
     "working": 6,
     "active10m": 1,
     "active24h": 1,
-    "events24h": 30
+    "events24h": 0
   },
   "schema": 2,
   "weather": {
@@ -829,170 +829,7 @@
     ],
     "accuracy": 40.9,
     "postedToday": 30,
-    "cityResults": [
-      {
-        "city": "San Diego",
-        "date": "2026-12-05",
-        "call": "65\u00b0 to 66\u00b0",
-        "actual": 67,
-        "actualUnit": "F",
-        "actualF": 67.0,
-        "correct": false
-      },
-      {
-        "city": "Las Vegas",
-        "date": "2026-12-05",
-        "call": "56\u00b0 to 57\u00b0",
-        "actual": 58,
-        "actualUnit": "F",
-        "actualF": 58.0,
-        "correct": false
-      },
-      {
-        "city": "Seattle",
-        "date": "2026-12-05",
-        "call": "48\u00b0 to 49\u00b0",
-        "actual": 49,
-        "actualUnit": "F",
-        "actualF": 49.0,
-        "correct": true
-      },
-      {
-        "city": "San Francisco",
-        "date": "2026-12-05",
-        "call": "58\u00b0 to 59\u00b0",
-        "actual": 60,
-        "actualUnit": "F",
-        "actualF": 60.0,
-        "correct": false
-      },
-      {
-        "city": "Phoenix",
-        "date": "2026-12-05",
-        "call": "62\u00b0 to 63\u00b0",
-        "actual": 63,
-        "actualUnit": "F",
-        "actualF": 63.0,
-        "correct": true
-      },
-      {
-        "city": "Denver",
-        "date": "2026-12-05",
-        "call": "39\u00b0 to 40\u00b0",
-        "actual": 34,
-        "actualUnit": "F",
-        "actualF": 34.0,
-        "correct": false
-      },
-      {
-        "city": "San Antonio",
-        "date": "2026-12-05",
-        "call": "83\u00b0 to 84\u00b0",
-        "actual": 84,
-        "actualUnit": "F",
-        "actualF": 84.0,
-        "correct": true
-      },
-      {
-        "city": "Oklahoma City",
-        "date": "2026-12-05",
-        "call": "65\u00b0 to 66\u00b0",
-        "actual": 71,
-        "actualUnit": "F",
-        "actualF": 71.0,
-        "correct": false
-      },
-      {
-        "city": "New Orleans",
-        "date": "2026-12-05",
-        "call": "78\u00b0 to 79\u00b0",
-        "actual": 79,
-        "actualUnit": "F",
-        "actualF": 79.0,
-        "correct": true
-      },
-      {
-        "city": "Minneapolis",
-        "date": "2026-12-05",
-        "call": "46\u00b0 to 47\u00b0",
-        "actual": 43,
-        "actualUnit": "F",
-        "actualF": 43.0,
-        "correct": false
-      },
-      {
-        "city": "Dallas",
-        "date": "2026-12-05",
-        "call": "75\u00b0 to 76\u00b0",
-        "actual": 83,
-        "actualUnit": "F",
-        "actualF": 83.0,
-        "correct": false
-      },
-      {
-        "city": "Austin",
-        "date": "2026-12-05",
-        "call": "83\u00b0 to 84\u00b0",
-        "actual": 84,
-        "actualUnit": "F",
-        "actualF": 84.0,
-        "correct": true
-      },
-      {
-        "city": "Houston",
-        "date": "2026-12-05",
-        "call": "81\u00b0 to 82\u00b0",
-        "actual": 81,
-        "actualUnit": "F",
-        "actualF": 81.0,
-        "correct": true
-      },
-      {
-        "city": "Chicago",
-        "date": "2026-12-05",
-        "call": "56-57\u00b0F",
-        "actual": 56,
-        "actualUnit": "F",
-        "actualF": 56.0,
-        "correct": true
-      },
-      {
-        "city": "Trenton",
-        "date": "2026-12-05",
-        "call": "66\u00b0 to 67\u00b0",
-        "actual": 66,
-        "actualUnit": "F",
-        "actualF": 66.0,
-        "correct": true
-      },
-      {
-        "city": "Louisville",
-        "date": "2026-12-05",
-        "call": "67\u00b0 to 68\u00b0",
-        "actual": 66,
-        "actualUnit": "F",
-        "actualF": 66.0,
-        "correct": false
-      },
-      {
-        "city": "Newark",
-        "date": "2026-12-05",
-        "call": "68\u00b0 to 69\u00b0",
-        "actual": 68,
-        "actualUnit": "F",
-        "actualF": 68.0,
-        "correct": true
-      },
-      {
-        "city": "Boston",
-        "date": "2026-12-05",
-        "call": "62\u00b0 to 63\u00b0",
-        "actual": 63,
-        "actualUnit": "F",
-        "actualF": 63.0,
-        "correct": true
-      }
-    ]
+    "cityResults": []
   },
   "assistant": {
     "mentionsToday": 0
