@@ -398,8 +398,8 @@
         "lastResult": "win",
         "lastResultAt": 1796317249000
       },
-      "callCity": "Trenton",
-      "callAt": 1796565699000,
+      "callCity": "Chicago",
+      "callAt": 1796569213000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796458237000,
@@ -408,13 +408,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796565699000,
+      "lastPostAt": 1796569213000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 55.0,
-      "callsToday": 16,
+      "callsToday": 17,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -427,7 +427,7 @@
         1,
         0,
         9,
-        0,
+        1,
         0,
         0,
         0,
@@ -696,9 +696,9 @@
       },
       {
         "name": "Chicago",
-        "call": "56-57\u00b0F",
-        "resolved": true,
-        "correct": true
+        "call": "40-41\u00b0F",
+        "resolved": false,
+        "correct": null
       },
       {
         "name": "Buenos Aires",
@@ -828,7 +828,7 @@
       }
     ],
     "accuracy": 40.9,
-    "postedToday": 16,
+    "postedToday": 17,
     "cityResults": [
       {
         "city": "San Diego",
