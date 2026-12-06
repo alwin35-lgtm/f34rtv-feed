@@ -398,8 +398,8 @@
         "lastResult": "win",
         "lastResultAt": 1796317249000
       },
-      "callCity": "Toronto",
-      "callAt": 1796565626000,
+      "callCity": "Miami",
+      "callAt": 1796565636000,
       "lastError": null,
       "lastErrorAt": null,
       "heartbeatAt": 1796458237000,
@@ -408,13 +408,13 @@
       "webhookQuarantined": false,
       "stale": false,
       "alert": null,
-      "lastPostAt": 1796565626000,
+      "lastPostAt": 1796565636000,
       "noTrade": {
         "count": 0,
         "rate": 0.0
       },
       "accuracy20": 55.0,
-      "callsToday": 9,
+      "callsToday": 10,
       "missed24h": 0,
       "eventsByHour": [
         0,
@@ -426,7 +426,7 @@
         0,
         1,
         0,
-        2,
+        3,
         0,
         0,
         0,
@@ -744,7 +744,7 @@
       },
       {
         "name": "Miami",
-        "call": "85\u00b0 to 86\u00b0",
+        "call": "84\u00b0 to 85\u00b0",
         "resolved": false,
         "correct": null
       },
@@ -828,7 +828,7 @@
       }
     ],
     "accuracy": 40.9,
-    "postedToday": 9,
+    "postedToday": 10,
     "cityResults": [
       {
         "city": "San Diego",
