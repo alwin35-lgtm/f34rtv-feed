@@ -697,8 +697,8 @@
       {
         "name": "Chicago",
         "call": "56-57\u00b0F",
-        "resolved": false,
-        "correct": null
+        "resolved": true,
+        "correct": true
       },
       {
         "name": "Buenos Aires",
@@ -827,9 +827,81 @@
         "correct": null
       }
     ],
-    "accuracy": 40.2,
+    "accuracy": 41.2,
     "postedToday": 0,
     "cityResults": [
+      {
+        "city": "San Antonio",
+        "date": "2026-12-05",
+        "call": "83\u00b0 to 84\u00b0",
+        "actual": 84,
+        "actualUnit": "F",
+        "actualF": 84.0,
+        "correct": true
+      },
+      {
+        "city": "Oklahoma City",
+        "date": "2026-12-05",
+        "call": "65\u00b0 to 66\u00b0",
+        "actual": 71,
+        "actualUnit": "F",
+        "actualF": 71.0,
+        "correct": false
+      },
+      {
+        "city": "New Orleans",
+        "date": "2026-12-05",
+        "call": "78\u00b0 to 79\u00b0",
+        "actual": 79,
+        "actualUnit": "F",
+        "actualF": 79.0,
+        "correct": true
+      },
+      {
+        "city": "Minneapolis",
+        "date": "2026-12-05",
+        "call": "46\u00b0 to 47\u00b0",
+        "actual": 43,
+        "actualUnit": "F",
+        "actualF": 43.0,
+        "correct": false
+      },
+      {
+        "city": "Dallas",
+        "date": "2026-12-05",
+        "call": "75\u00b0 to 76\u00b0",
+        "actual": 83,
+        "actualUnit": "F",
+        "actualF": 83.0,
+        "correct": false
+      },
+      {
+        "city": "Austin",
+        "date": "2026-12-05",
+        "call": "83\u00b0 to 84\u00b0",
+        "actual": 84,
+        "actualUnit": "F",
+        "actualF": 84.0,
+        "correct": true
+      },
+      {
+        "city": "Houston",
+        "date": "2026-12-05",
+        "call": "81\u00b0 to 82\u00b0",
+        "actual": 81,
+        "actualUnit": "F",
+        "actualF": 81.0,
+        "correct": true
+      },
+      {
+        "city": "Chicago",
+        "date": "2026-12-05",
+        "call": "56-57\u00b0F",
+        "actual": 56,
+        "actualUnit": "F",
+        "actualF": 56.0,
+        "correct": true
+      },
       {
         "city": "Trenton",
         "date": "2026-12-05",
@@ -919,78 +991,6 @@
         "actualUnit": "F",
         "actualF": 47.0,
         "correct": false
-      },
-      {
-        "city": "San Francisco",
-        "date": "2026-12-04",
-        "call": "59\u00b0 to 60\u00b0",
-        "actual": 59,
-        "actualUnit": "F",
-        "actualF": 59.0,
-        "correct": true
-      },
-      {
-        "city": "Phoenix",
-        "date": "2026-12-04",
-        "call": "66\u00b0 to 67\u00b0",
-        "actual": 66,
-        "actualUnit": "F",
-        "actualF": 66.0,
-        "correct": true
-      },
-      {
-        "city": "Denver",
-        "date": "2026-12-04",
-        "call": "48\u00b0 to 49\u00b0",
-        "actual": 48,
-        "actualUnit": "F",
-        "actualF": 48.0,
-        "correct": true
-      },
-      {
-        "city": "San Antonio",
-        "date": "2026-12-04",
-        "call": "80\u00b0 to 81\u00b0",
-        "actual": 82,
-        "actualUnit": "F",
-        "actualF": 82.0,
-        "correct": false
-      },
-      {
-        "city": "Oklahoma City",
-        "date": "2026-12-04",
-        "call": "63\u00b0 to 64\u00b0",
-        "actual": 64,
-        "actualUnit": "F",
-        "actualF": 64.0,
-        "correct": true
-      },
-      {
-        "city": "New Orleans",
-        "date": "2026-12-04",
-        "call": "82\u00b0 to 83\u00b0",
-        "actual": 83,
-        "actualUnit": "F",
-        "actualF": 83.0,
-        "correct": true
-      },
-      {
-        "city": "Minneapolis",
-        "date": "2026-12-04",
-        "call": "48\u00b0 to 49\u00b0",
-        "actual": 46,
-        "actualUnit": "F",
-        "actualF": 46.0,
-        "correct": false
-      },
-      {
-        "city": "Dallas",
-        "date": "2026-12-04",
-        "call": "74\u00b0 to 75\u00b0",
-        "actual": 75,
-        "actualUnit": "F",
-        "actualF": 75.0,
-        "correct": true
       }
     ]
   },
