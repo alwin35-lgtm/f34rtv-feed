@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T20:01:16.281517Z",
-  "generatedAtMs": 1796673676281,
+  "generatedAt": "2026-12-07T20:06:16.318032Z",
+  "generatedAtMs": 1796673976318,
   "theme": "Markets",
   "themeHub": {
     "x": 0.5,
@@ -113,8 +113,8 @@
         "x": 0.35,
         "y": 0.68
       },
-      "lastActive": "2026-12-07T20:01:16.281517Z",
-      "lastActiveMs": 1796673676281,
+      "lastActive": "2026-12-07T20:06:16.318032Z",
+      "lastActiveMs": 1796673976318,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -182,8 +182,8 @@
         "x": 0.5,
         "y": 0.68
       },
-      "lastActive": "2026-12-07T20:01:16.281517Z",
-      "lastActiveMs": 1796673676281,
+      "lastActive": "2026-12-07T20:06:16.318032Z",
+      "lastActiveMs": 1796673976318,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -251,8 +251,8 @@
         "x": 0.4,
         "y": 0.68
       },
-      "lastActive": "2026-12-07T20:01:16.281517Z",
-      "lastActiveMs": 1796673676281,
+      "lastActive": "2026-12-07T20:06:16.318032Z",
+      "lastActiveMs": 1796673976318,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -320,8 +320,8 @@
         "x": 0.5,
         "y": 0.25
       },
-      "lastActive": "2026-12-07T20:01:16.281517Z",
-      "lastActiveMs": 1796673676281,
+      "lastActive": "2026-12-07T20:06:16.318032Z",
+      "lastActiveMs": 1796673976318,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -384,8 +384,8 @@
         "x": 0.5,
         "y": 0.2
       },
-      "lastActive": "2026-12-07T20:01:16.281517Z",
-      "lastActiveMs": 1796673676281,
+      "lastActive": "2026-12-07T20:06:16.318032Z",
+      "lastActiveMs": 1796673976318,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
@@ -455,8 +455,8 @@
         "x": 0.62,
         "y": 0.62
       },
-      "lastActive": "2026-12-07T20:01:16.281517Z",
-      "lastActiveMs": 1796673676281,
+      "lastActive": "2026-12-07T20:06:16.318032Z",
+      "lastActiveMs": 1796673976318,
       "events24h": 0,
       "runLive": true,
       "callingNow": false,
